@@ -136,6 +136,7 @@ Planned experiment:
 - [ ] integrate Eagle-3 deepspec into full GRPO without errors and recheck results
 - [ ] integrate prefix/ ngramm  into full GRPO without errors and recheck results
 - [ ] compare acceptance, log_probs, proposal tokens, speed, proposal distribution and measure speed with greedy acceptance.
+- [ ] Made good report and talk about report with my science boss
 - [ ]  ??
 
 The first experiment keeps the drafter frozen:
