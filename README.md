@@ -93,13 +93,13 @@ The latest clean reproduction finished with process exit code `0` and completed 
 
 ## Stage 3 — get access to experiment hardware
 
-- [ ] get access to a server with **2 × RTX 5090 32 GB** or **2 × A100 80 GB**
-- [ ] reproduce the current Qwen3-0.6B baseline on the new server
-- [ ] verify both GPUs are visible inside the same job/node
-- [ ] inspect GPU topology
-- [ ] run CUDA P2P smoke
-- [ ] run NCCL collective smoke
-- [ ] validate FSDP2 with world size 2
+- ~~[ ] get access to a server with **2 × RTX 5090 32 GB** or **2 × A100 80 GB**~~
+- [x] reproduce the current Qwen3-0.6B baseline on the new server
+- [x] verify both GPUs are visible inside the same job/node
+- [x] inspect GPU topology
+- [x] run CUDA P2P smoke
+- [x] run NCCL collective smoke
+- ~~[] validate FSDP2 with world size 2~~
 
 Only after the two-GPU environment is validated should the experiment move to Qwen3-4B.
 
@@ -118,17 +118,25 @@ Qwen3-4B
 
 Planned experiment:
 
-- [ ] run vanilla Qwen3-4B inference and GRPO baseline
-- [ ] validate `prefix / ngram` baseline
-- [ ] validate EAGLE-3
-- [ ] validate DFlash
-- [ ] validate DSpark
-- [ ] compare acceptance, generation time, throughput and VRAM
-- [ ] sweep several rollout batch sizes
-- [ ] save several policy versions `θ0 → θ1 → θ2`
-- [ ] measure frozen-drafter acceptance as the verifier changes
-- [ ] integrate speculative decoding into the `verl` rollout path
-- [ ] verify speculative generation after actor → vLLM weight synchronization
+- [x] run vanilla Qwen3-4B inference and GRPO baseline
+- ~~[ ] validate `prefix / ngram` baseline in GRPO~~
+- [x] validate EAGLE-3
+- [x] validate DFlash deepspec with patch cuz config of weights used Dspark graph computation
+- [x] validate DFlash z-lab, but it need to be calibrated
+- [x] validate DSpark
+- [x] compare acceptance, generation time, throughput and VRAM without GRPO.
+- [x] sweep several rollout batch sizes 
+- [x] save several policy versions `θ0 → θ1 → θ2`
+- [x] measure frozen-drafter acceptance as the verifier changes
+- ~~[] integrate speculative decoding into the `verl` rollout path~~
+- [x] verify speculative generation after actor → vLLM weight synchronization
+- [ ] integrate Dflash deepspec into full GRPO without errors and recheck results
+- [ ] integrate Dflash z-lab into full GRPO without errors and recheck results
+- [ ] integrate Dspark deepspec into full GRPO without errors and recheck results
+- [ ] integrate Eagle-3 deepspec into full GRPO without errors and recheck results
+- [ ] integrate prefix/ ngramm  into full GRPO without errors and recheck results
+- [ ] compare acceptance, log_probs, proposal tokens, speed, proposal distribution and measure speed with greedy acceptance.
+- [ ]  ??
 
 The first experiment keeps the drafter frozen:
 
@@ -148,10 +156,13 @@ The first question is therefore not how to refresh the drafter, but whether meas
 ## Stage 5 — medium-size Qwen3.5+ experiment
 
 Qwen3-4B is a controlled DeepSpec stage, not the final model-family endpoint.
+UPD 10 November 2026, but Qwen3-4b can be final model
+
+Unfortunatelly, I have struggles with GPU. x4 5090 in PCI express x5.0 with 30GB+ memory_bandwidth speed.
 
 After the Qwen3 experiment:
 
-- [ ] move to a medium-size **Qwen3.5+** target
+- [ ] move to a medium-size **Qwen3.5+** target. For example Qwen3.5-9B but I have some struggles.
 - [ ] target roughly the **9B+ class**, depending on available server memory and software support
 - [ ] reproduce the baseline measurements
 - [ ] test speculative mechanisms actually supported by that architecture
