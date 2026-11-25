@@ -130,12 +130,12 @@ Planned experiment:
 - [x] measure frozen-drafter acceptance as the verifier changes
 - ~~[] integrate speculative decoding into the `verl` rollout path~~
 - [x] verify speculative generation after actor → vLLM weight synchronization
-- [ ] integrate Dflash deepspec into full GRPO without errors and recheck results
-- [ ] integrate Dflash z-lab into full GRPO without errors and recheck results
-- [ ] integrate Dspark deepspec into full GRPO without errors and recheck results
-- [ ] integrate Eagle-3 deepspec into full GRPO without errors and recheck results
-- [ ] integrate prefix/ ngramm  into full GRPO without errors and recheck results
-- [ ] compare acceptance, log_probs, proposal tokens, speed, proposal distribution and measure speed with greedy acceptance.
+- [x] integrate Dflash deepspec into full GRPO without errors and recheck results
+- [x] integrate Dflash z-lab into full GRPO without errors and recheck results
+- [x] integrate Dspark deepspec into full GRPO without errors and recheck results
+- [x] integrate Eagle-3 deepspec into full GRPO without errors and recheck results
+- [x] integrate prefix/ ngramm  into full GRPO without errors and recheck results
+- [x] compare acceptance, log_probs, proposal tokens, speed, proposal distribution and measure speed with greedy acceptance.
 - [ ] Made good report and talk about report with my science boss
 - [ ]  ??
 
