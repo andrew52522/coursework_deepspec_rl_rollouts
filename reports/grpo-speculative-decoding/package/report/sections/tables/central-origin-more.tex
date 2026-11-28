@@ -1,0 +1,35 @@
+% Source: T03_central_original_runs_and_new_AR_normalization.csv, 03_acceptance_counters.csv
+\begin{table}[H]
+\caption{Нормирование исходных запусков и счётчики acceptance}
+\label{tab:central-origin-more}
+\centering
+\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Метод & Старт & \(S_{\mathrm{gen}}\) & \(S_{\mathrm{GRPO}}\) & \(S_{\mathrm{TPS}}\) & Accepted & Proposed & Verify \\
+\midrule
+AR & \(\theta_{0}\) & \num{0.650} & \num{0.712} & \num{0.638} & -- & -- & -- \\
+DSpark & \(\theta_{0}\) & \num{2.354} & \num{1.571} & \num{2.338} & \num{135564} & \num{207382} & \num{29626} \\
+DeepSpec DFlash & \(\theta_{0}\) & \num{2.175} & \num{1.521} & \num{2.195} & \num{135592} & \num{225890} & \num{32270} \\
+ZLab DFlash & \(\theta_{0}\) & \num{2.110} & \num{1.520} & \num{2.077} & \num{126148} & \num{263319} & \num{37617} \\
+EAGLE-3 & \(\theta_{0}\) & \num{1.769} & \num{1.377} & \num{1.753} & \num{130918} & \num{240072} & \num{34296} \\
+n-gram & \(\theta_{0}\) & \num{0.838} & \num{0.859} & \num{0.837} & \num{42988} & \num{264531} & \num{37894} \\
+AR & \(\theta_{200}^{\mathrm{new}}\) & \num{0.589} & \num{0.661} & \num{0.591} & -- & -- & -- \\
+DSpark & \(\theta_{200}^{\mathrm{new}}\) & \num{2.051} & \num{1.473} & \num{2.062} & \num{134764} & \num{208145} & \num{29735} \\
+DeepSpec DFlash & \(\theta_{200}^{\mathrm{new}}\) & \num{2.182} & \num{1.521} & \num{2.216} & \num{133961} & \num{225169} & \num{32167} \\
+ZLab DFlash & \(\theta_{200}^{\mathrm{new}}\) & \num{1.967} & \num{1.445} & \num{1.986} & \num{127448} & \num{265419} & \num{37917} \\
+EAGLE-3 & \(\theta_{200}^{\mathrm{new}}\) & \num{1.858} & \num{1.406} & \num{1.841} & \num{129314} & \num{232771} & \num{33253} \\
+n-gram & \(\theta_{200}^{\mathrm{new}}\) & \num{0.814} & \num{0.842} & \num{0.809} & \num{42244} & \num{258209} & \num{36991} \\
+AR & \(\theta_{450}\) & \num{0.595} & \num{0.666} & \num{0.589} & -- & -- & -- \\
+DSpark & \(\theta_{450}\) & \num{2.247} & \num{1.541} & \num{2.237} & \num{136626} & \num{209062} & \num{29866} \\
+DeepSpec DFlash & \(\theta_{450}\) & \num{1.988} & \num{1.440} & \num{1.994} & \num{135530} & \num{225540} & \num{32220} \\
+ZLab DFlash & \(\theta_{450}\) & \num{1.965} & \num{1.451} & \num{1.956} & \num{128723} & \num{265790} & \num{37970} \\
+EAGLE-3 & \(\theta_{450}\) & \num{1.719} & \num{1.349} & \num{1.721} & \num{133393} & \num{240926} & \num{34418} \\
+n-gram & \(\theta_{450}\) & \num{0.765} & \num{0.805} & \num{0.757} & \num{43185} & \num{262700} & \num{37624} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}
+Для исходных AR-запусков speculative counters неприменимы. \(S_{\mathrm{TPS}}\) делит TPS исходного запуска на средний TPS повторных AR-запусков того же checkpoint.
+\end{minipage}
+\end{table}

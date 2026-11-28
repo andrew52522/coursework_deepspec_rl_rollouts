@@ -1,0 +1,40 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{technical-report}[2026/11/28 Single-column coursework report style]
+
+\RequirePackage[letterpaper,hmargin=0.70in,top=0.75in,bottom=0.75in]{geometry}
+\RequirePackage{fontspec}
+\RequirePackage[english,russian]{babel}
+\setmainfont{cmunrm.otf}[
+  BoldFont = cmunbx.otf,
+  ItalicFont = cmunti.otf,
+  BoldItalicFont = cmunbi.otf
+]
+\RequirePackage{graphicx}
+\RequirePackage{booktabs}
+\RequirePackage{amsmath}
+\RequirePackage{array}
+\RequirePackage{longtable}
+\RequirePackage{tabularx}
+\RequirePackage{float}
+\RequirePackage{placeins}
+\RequirePackage{siunitx}
+\RequirePackage[font=small,labelfont=bf,labelsep=period,justification=raggedright]{caption}
+\RequirePackage{xurl}
+\RequirePackage[hidelinks]{hyperref}
+\urlstyle{same}
+\AddToHook{cmd/thebibliography/after}{\raggedright}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\emergencystretch}{1em}
+\sisetup{output-decimal-marker={,}, group-digits=integer, group-separator={\,}, group-minimum-digits=4}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\newcommand{\reportfigure}[4][\linewidth]{%
+  \begin{figure}[H]
+    \centering
+    \includegraphics[width=#1,height=0.48\textheight,keepaspectratio]{#2}
+    \caption{#3}
+    \label{#4}
+  \end{figure}
+}

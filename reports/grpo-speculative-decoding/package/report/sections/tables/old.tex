@@ -1,0 +1,27 @@
+% Source: T02_old_comparison.csv
+\begin{table}[H]
+\caption{Десятишаговые запуски старого сравнения}
+\label{tab:old}
+\centering
+\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Метод & Старт & Generation, с/шаг & Шаг, с & TPS & Reward, \% \\
+\midrule
+AR & \(\theta_{0}\) & \num{29.872} & \num{42.673} & \num{555.97} & \num{61.25} \\
+DSpark & \(\theta_{0}\) & \num{8.289} & \num{21.317} & \num{2028.48} & \num{62.03} \\
+DeepSpec DFlash & \(\theta_{0}\) & \num{9.853} & \num{22.801} & \num{1733.04} & \num{62.03} \\
+ZLab DFlash & \(\theta_{0}\) & \num{10.059} & \num{22.848} & \num{1659.36} & \num{62.19} \\
+EAGLE-3 & \(\theta_{0}\) & \num{9.630} & \num{22.283} & \num{1741.80} & \num{61.72} \\
+AR & \(\theta_{200}^{\mathrm{old}}\) & \num{49.306} & \num{63.110} & \num{335.43} & \num{89.53} \\
+DSpark & \(\theta_{200}^{\mathrm{old}}\) & \num{12.560} & \num{26.320} & \num{1322.80} & \num{87.97} \\
+DeepSpec DFlash & \(\theta_{200}^{\mathrm{old}}\) & \num{12.336} & \num{26.178} & \num{1332.97} & \num{89.06} \\
+ZLab DFlash & \(\theta_{200}^{\mathrm{old}}\) & \num{14.678} & \num{28.427} & \num{1112.35} & \num{88.59} \\
+EAGLE-3 & \(\theta_{200}^{\mathrm{old}}\) & \num{13.711} & \num{27.385} & \num{1175.10} & \num{88.75} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}
+Один запуск на условие. TPS относится к generation. Reward получен в ходе локальных обновлений.
+\end{minipage}
+\end{table}

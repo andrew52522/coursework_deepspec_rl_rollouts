@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "legacy_csv_byte_equal": 20,
+  "controls": {
+    "0": {
+      "reward": 0.5375,
+      "mixed": 0.51875,
+      "pooled_acceptance": 0.654947513170127,
+      "first_acceptance": 0.6317751360064477
+    },
+    "450": {
+      "reward": 0.871875,
+      "mixed": 0.20625,
+      "pooled_acceptance": 0.6542915255529039,
+      "first_acceptance": 0.5824684721935084
+    }
+  },
+  "comparisons": [
+    {
+      "output": "D01_reward_steps.csv",
+      "reference": "ds_sol2_advantages_100_steps.csv",
+      "rows": 100,
+      "reference_sha256": "464ecc6993af166db5211b2ef805a744f14669cd7428266c1694392a2a29e4cc",
+      "max_abs_float_difference": 0
+    },
+    {
+      "output": "D02_probe_states.csv",
+      "reference": "ds_15_fixed_probe_states.csv",
+      "rows": 110,
+      "reference_sha256": "1de3fb1736ebf321a63d16e371ee30ce7ffc13674f5de6f28c91a1993bab286b",
+      "max_abs_float_difference": 0
+    },
+    {
+      "output": "D03_ess_measurements.csv",
+      "reference": "ds_sol2_ess_all_measurements.csv",
+      "rows": 1200,
+      "reference_sha256": "313ce7d7fdeb85fa703d4887024e5a9efdc7c18e433797ca4ab56b4dc8ff9e14",
+      "max_abs_float_difference": 2.546585164964199e-11
+    },
+    {
+      "output": "D04_acceptance_steps.csv",
+      "reference": "ds_sol2_acceptance_100_steps.csv",
+      "rows": 100,
+      "reference_sha256": "78f0985c21adf7999fef6f35bd06aa97930665402c9a09363dd1b1eeec0401dd",
+      "max_abs_float_difference": 0
+    }
+  ],
+  "abs_tol": 1e-09,
+  "rel_tol": 1e-12
+}

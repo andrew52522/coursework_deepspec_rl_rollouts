@@ -1,0 +1,50 @@
+{
+  "upstream_project": "https://github.com/andrew52522/coursework_deepspec_rl_rollouts",
+  "project_commit": "53bb6dd95d3a1a30b7d80320f9b3307963aaf80a",
+  "project_source_pins": {
+    "scripts/setup.sh": "348bd94bad65ce91d3b5ce2aa248ccf442ba02ca4982c3fd73e7c0f0cd390d74",
+    "scripts/run_baseline.sh": "0797e59e11fc3abc7927c9b7b3ca3dab637e5c86e4caf37bcb91974f2a37b5e5",
+    "docker/Dockerfile.cu130": "64ad77d3a444210064b1b82f62ad3a7bc0bae9b8d82cb40ddb1dea6290b9d58a",
+    "environment/versions.env": "a056580851dd58a22aa300ed6fd21f98616b2e3b553f1a8dfdca5cd459ed19ea"
+  },
+  "versions_env": {
+    "VERL_COMMIT": "6093e007cc341973c9d9a6fb3867a85976c7c458",
+    "CUDA_BASE_IMAGE": "nvidia/cuda:13.0.2-devel-ubuntu24.04",
+    "CUDA_TOOLKIT_VERSION": "13.0.2",
+    "UV_VERSION": "0.11.16",
+    "PYTHON_VERSION": "3.12.3",
+    "TORCH_VERSION": "2.13.0+cu130",
+    "RAY_VERSION": "2.55.1",
+    "VLLM_VERSION": "0.29.0",
+    "TRANSFORMERS_VERSION": "5.12.1",
+    "MODEL_ID": "Qwen/Qwen3-0.6B",
+    "DATASET": "GSM8K"
+  },
+  "baseline_report_sha256": "e744a68f5cecd8ab188269c95d288ca2a3687f27801ccb59ab0942726268b7d0",
+  "baseline_configuration_as_recorded": {
+    "Model": "Qwen/Qwen3-0.6B",
+    "Dataset": "GSM8K",
+    "Algorithm": "GRPO",
+    "Actor strategy": "FSDP2",
+    "Reference strategy": "FSDP2",
+    "Actor dtype": "bfloat16",
+    "Rollout engine": "vLLM",
+    "vLLM model runner": "V2",
+    "GPUs": "1",
+    "train_batch_size": "4 prompt groups",
+    "rollout.n": "16 completions per prompt",
+    "trajectories": "64",
+    "PPO mini-batch size": "2 prompt groups",
+    "PPO epochs": "1",
+    "configured actor optimizer updates": "2",
+    "max prompt length": "256",
+    "max response length": "512",
+    "max model length": "768",
+    "actor token budget per GPU": "1024",
+    "rollout max_num_seqs": "8",
+    "rollout max_num_batched_tokens": "2048",
+    "rollout gpu_memory_utilization": "0.35",
+    "rollout enforce_eager": "true"
+  },
+  "baseline_is_context_only": true
+}

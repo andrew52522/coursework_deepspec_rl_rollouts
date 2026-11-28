@@ -1,0 +1,20 @@
+{
+  "status": "STATIC_PASS_ONLY",
+  "notebook_cells": 26,
+  "code_cells": 16,
+  "nbformat_valid": true,
+  "python_cells_compile": true,
+  "old_outputs_copied": false,
+  "external_paths_in_analysis_code": false,
+  "complete_run_all_passed": false,
+  "input_bundle_received": false,
+  "source_report": "SOL6.2 text only; archive not attached",
+  "limitations": [
+    "Full data verification pending",
+    "Fresh Jupyter kernel startup failed in this environment",
+    "Figures not generated/reviewed",
+    "SOL2 review of new outputs pending"
+  ],
+  "incomplete_input_guard": "PASS: incomplete data are rejected",
+  "bundle_path_escape_guard": "PASS"
+}

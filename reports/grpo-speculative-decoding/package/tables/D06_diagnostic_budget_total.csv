@@ -1,0 +1,2 @@
+family,initialization_s,config_wall_s,training_command_wall_s,generation_s,measured_steps_s,probe0_within_initialization_s,probes1_10_within_steps_s
+dspark_diagnostics,1625.286971682,104.89777924899863,5127.511800056,765.859817940991,3249.4366944529993,304.592769189,1234.2101835830001

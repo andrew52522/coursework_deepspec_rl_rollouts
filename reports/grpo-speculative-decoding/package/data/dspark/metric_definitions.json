@@ -1,0 +1,190 @@
+{
+  "schema_version": "sol62.dspark.metrics.v1.1",
+  "historical": {
+    "e2e/mixed_group_fraction": {
+      "file": "metrics_steps.csv",
+      "native_writer": "GRPO450 outer/task3_launcher/cw_e2e.py:36-120",
+      "independent_source": "e2e/batch_<step>.json#/records",
+      "definition": "count(groups with both 0 and 1 among 4 stored binary rewards)/16",
+      "steps_finite": 450,
+      "missing_steps": [],
+      "duplicate_steps": []
+    },
+    "e2e/nonzero_advantage_fraction": {
+      "file": "metrics_steps.csv",
+      "native_writer": "GRPO450 outer/task3_launcher/cw_e2e.py:36-120",
+      "independent_source": "e2e/batch_<step>.json#/records",
+      "definition": "count(responses with any saved advantage != 0 on response_mask)/64",
+      "steps_finite": 450,
+      "missing_steps": [],
+      "duplicate_steps": []
+    },
+    "e2e/has_reward_pg_signal": {
+      "file": "metrics_steps.csv",
+      "native_writer": "GRPO450 outer/task3_launcher/cw_e2e.py:36-120",
+      "independent_source": "e2e/batch_<step>.json#/records",
+      "definition": "int(count(responses with any saved unmasked nonzero advantage)>0)",
+      "steps_finite": 450,
+      "missing_steps": [],
+      "duplicate_steps": []
+    },
+    "e2e/mixed_groups": {
+      "file": "metrics_steps.csv",
+      "native_writer": "GRPO450 outer/task3_launcher/cw_e2e.py:36-120",
+      "independent_source": "e2e/batch_<step>.json#/records",
+      "definition": "count(mixed groups)",
+      "steps_finite": 450,
+      "missing_steps": [],
+      "duplicate_steps": []
+    },
+    "e2e/nonzero_advantage_answers": {
+      "file": "metrics_steps.csv",
+      "native_writer": "GRPO450 outer/task3_launcher/cw_e2e.py:36-120",
+      "independent_source": "e2e/batch_<step>.json#/records",
+      "definition": "count(responses with any saved unmasked nonzero advantage)",
+      "steps_finite": 450,
+      "missing_steps": [],
+      "duplicate_steps": []
+    },
+    "e2e/answers": {
+      "file": "metrics_steps.csv",
+      "native_writer": "GRPO450 outer/task3_launcher/cw_e2e.py:36-120",
+      "independent_source": "e2e/batch_<step>.json#/records",
+      "definition": "number of nonpadding response records",
+      "steps_finite": 450,
+      "missing_steps": [],
+      "duplicate_steps": []
+    },
+    "e2e/positive_answers": {
+      "file": "metrics_steps.csv",
+      "native_writer": "GRPO450 outer/task3_launcher/cw_e2e.py:36-120",
+      "independent_source": "e2e/batch_<step>.json#/records",
+      "definition": "count(saved binary reward=1)",
+      "steps_finite": 450,
+      "missing_steps": [],
+      "duplicate_steps": []
+    },
+    "e2e/positive_fraction": {
+      "file": "metrics_steps.csv",
+      "native_writer": "GRPO450 outer/task3_launcher/cw_e2e.py:36-120",
+      "independent_source": "e2e/batch_<step>.json#/records",
+      "definition": "positive answers divided by responses",
+      "steps_finite": 450,
+      "missing_steps": [],
+      "duplicate_steps": []
+    }
+  },
+  "advantages": {
+    "formula": "A_i=(r_i - mean_4(r))/(sample_std_4(r, ddof=1)+1e-6); multiply by response_mask",
+    "source": "verl/trainer/ppo/core_algos.py:268-329",
+    "saved_versus_formula_separate": true,
+    "group_size_required": 4
+  },
+  "loss": {
+    "scope": "worker DP rank, minibatch optimizer attempt, and native microbatch",
+    "PG": "Dual clip vanilla. d=clip(log p_current - log p_old,-20,20); r=exp(d). max(-A*r,-A*clip(r,.8,1.2)); when A<0 take min with -3*A.",
+    "KL": "K3 low_var_kl, no straight-through +. z=clip(log p_theta0 - log p_current,-20,20); clamp(exp(z)-z-1,-10,10), evaluated on rollout response tokens.",
+    "beta": 0.001,
+    "total": "PG + beta * KL; actual total_loss mirrored from native loss",
+    "aggregation": "Native token-mean with response_mask and global valid response-token denominator per minibatch. DP-scaled microbatch partial sums, native actor averages minibatches.",
+    "entropy": "actor/entropy: native response-token masked mean full-vocabulary entropy of π_old recomputed before updates with temperature=1; coefficient=0",
+    "native_actor_entropy_source": "stage2_nd_msbzx/audit_code/trainer_base.py:_compute_old_log_prob lines 1794-1853",
+    "clipping": "native PG clipfrac and dual lower clipfrac. PPO KL is -masked_mean(clip(log p_current - log p_old,-20,20)) on rollout responses, distinct from θ0 loss.",
+    "exact_component_grad_norms": "N/A; scalar losses do not determine gradient magnitude"
+  },
+  "optimizer": {
+    "keys": [
+      "run_id",
+      "checkpoint_step",
+      "local_step",
+      "rank",
+      "minibatch",
+      "optimizer_attempt"
+    ],
+    "attempt": "Native call to FSDP optimizer_step within one actor minibatch; four planned per local step",
+    "native_guard": "preclip unscaled global grad norm; no-scaler BF16 skips nonfinite as native, otherwise optimizer.step() returns before marking applied",
+    "amp_scope": "Stock GradScaler backoff detection is provided for inspection; non-sealed AMP behavior unverified",
+    "grad_norm_units": "parameter-gradient L2 before clipping at 1",
+    "lr": "Actual optimizer param-group LR at attempt, native LR schedule outside optimizer hook",
+    "combine": "Require same phase decision across DP ranks, count a single logical update, avoid counting ranks as extra updates",
+    "timing": {
+      "loss_rank*.jsonl:formation_host_wall_s": "Per microbatch, host perf_counter wall from before the detached no-grad loss/ESS tensor operations to returning from their formation. Can include enqueue and implicit waits.",
+      "optimizer_rank*.jsonl:loss_diagnostics_formation_host_wall_s": "Sum of non-overlapping formation spans of microbatches for the same rank and optimizer attempt; nested inside minibatch_wall_including_loss_diag_s.",
+      "optimizer_rank*.jsonl:loss_materialization_export_host_wall_s": "Host perf_counter wall from first scalar materialization after the native minibatch through writing loss and PPO ESS sidecars. Includes potential .item()/cpu GPU waits and file I/O. Excludes writing the containing optimizer receipt.",
+      "incremental_gpu_time": "N/A; no explicit synchronization or profiler added. Host spans do not quantify full added GPU work."
+    }
+  },
+  "ess": {
+    "formula": "ESS=(sum_w)^2/sum_w2; relative=ESS/N",
+    "invalid": "Null rate for no eligible tokens, all-zero, or invalid log weights; status and flags retained. -inf means w=0.",
+    "numerical": "Log-sum-exp for raw log weights. Store log sums even if sum_w or sum_w2 cannot be represented; float null in that case.",
+    "old_over_rollout": {
+      "weight": "token raw exp(log π_old - log π_rollout); sequence raw exp(sum of valid token log ratios)",
+      "bounds": "±20 safety-bounded hypothetical view, before exp and after sum for sequence",
+      "applied": "none (rollout_is=null, rollout_rs=null, bypass=false); applied ESS N/A",
+      "mask": "response_mask token; filter zero-valid sequences for sequence view; each eligible response counted once",
+      "time": "once pre-update on the 64-answer batch after π_old recomputation",
+      "artifact": "pre_update_ess.jsonl"
+    },
+    "current_over_old": {
+      "weight": "per-token raw exp(log π_current - log π_old)",
+      "bounds": "±20 native numeric clamp in ratio; PPO .8..1.2 + negative-advantage cap branch act on the surrogate",
+      "applied": "PPO ratio as native loss input; no separate applied IS weight, applied_weight_ess null",
+      "mask": "response_mask only",
+      "time": "at loss forward before optimizer attempt; never pool different optimizer attempts",
+      "aggregation": "rank-local microbatch then same rank optimizer attempt. Merge disjoint DP partitions only for identical run/local_step/optimizer_attempt/minibatch/view/pair/level.",
+      "artifact": "loss_rank*.jsonl, ppo_ess_rank*.jsonl"
+    }
+  },
+  "fixed_probe": {
+    "artifact": "fixed_probe.jsonl",
+    "states": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "nll": "response-only -Σ log p(y_t|x_<t)/Σ mask; separate arithmetic mean of individual question means",
+    "kl": "unfiltered full-vocabulary KL(actor||theta0) via FP32 log-softmax at T=1; mean over fixed causal positions, prefix identical",
+    "causal": "index t in concatenated unpadded IDs is predicted by logits[t-1]; prompt and padding excluded from target mask",
+    "overhead": "elapsed_wall_s: driver wall from just before reading run context/manifest through the blocking worker RPC and complete rank-0 receipt validation. The end stamp is before writing the successful receipt and overhead sidecars.",
+    "runtime_status": "GPU_VERIFICATION_PENDING",
+    "step_wall_minus_probe_s": "Diagnostic step wall less measured successful probe interval; other diagnostic work and output serialization stay inside. This is not clean GRPO wall. Do not add nested timing fields.",
+    "success_record": {
+      "file": "probe.jsonl",
+      "status": "PASS",
+      "elapsed_wall_s": "same measured interval as fixed_probe overhead row"
+    },
+    "failure_record": {
+      "file": "probe_failures.jsonl",
+      "status": "FAILED",
+      "fields": [
+        "run_id",
+        "checkpoint_step",
+        "local_step",
+        "probe_sha256",
+        "elapsed_wall_s",
+        "error_type",
+        "error_message"
+      ],
+      "elapsed_wall_s": "driver probe entry to catching the original error; journal writing excluded",
+      "probe_sha256": "manifest payload SHA256, null if manifest digest could not be read",
+      "behavior": "best-effort receipt, re-raise original exception; failure records never become NLL/KL observations"
+    },
+    "engine_mode": "Preflight requires both engines to expose mode=None (idle). Restore exact training flags and engine mode after the eval context, even on exception."
+  },
+  "missing": [
+    "historical full-vocab fixed probe NLL/KL",
+    "historical native ESS",
+    "applied correction-weight ESS",
+    "PG and KL component gradients",
+    "runtime sampler equivalence and drafter invariance"
+  ]
+}

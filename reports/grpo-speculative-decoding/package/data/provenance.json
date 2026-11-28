@@ -1,0 +1,1986 @@
+{
+  "source_archive": "coursework_report_source_bundle.zip",
+  "source_archive_sha256": "ce249e59d69906201e908918da7ae100c2c519c204c3508bc8deee8521550eaf",
+  "source_manifest_sha256": "a8edee661316e4de658e2b751bc686a981a286d42ba55ff8046d746fb85b0fa4",
+  "source_schema_sha256": "a8ce578025d8139a534d0c2101004e375e0e543925341cbfecd4985a9ed7a45f",
+  "transform": {
+    "path": "scripts/adapt_source_bundle.py",
+    "version": 1,
+    "sha256": "390861bebd1a1bcacc873c619e71f91fe5ac09a8021ceb93b037ac02311bd80e"
+  },
+  "files": {
+    "data/runs.csv": {
+      "inputs": [
+        {
+          "path": "records/runs.jsonl",
+          "sha256": "f380d23ea2ca5b72704919db1f0108aae2edc4d0b341603b5c3cd5e3c2847064"
+        }
+      ],
+      "locator": "run_id",
+      "mapping": "Rename ar → ar_repeats, use checkpoint step and lineage.",
+      "omitted_fields": "Attempt paths, nested receipts and redundant registry metadata.",
+      "units": "checkpoint in outer steps"
+    },
+    "data/steps.csv": {
+      "inputs": [
+        {
+          "path": "records/steps.jsonl",
+          "sha256": "7a90a4a41ae38779088d1b63bd137e3e8f5e3786898673407687cb6c805eab13"
+        }
+      ],
+      "locator": "(run_id, local_step)",
+      "mapping": "Copy every numeric native metric without rounding. Counts come from batch_audit.answers/tokens.",
+      "omitted_fields": "Raw logged lines, scalar literal spellings, measurement event stamps, other audit metadata.",
+      "units": "timing_s/* in seconds, timing_per_token_ms/* in ms/token, response_tokens counts stored IDs, counts and fractions retain native semantics"
+    },
+    "data/responses.jsonl": {
+      "inputs": [
+        {
+          "path": "records/old_reward_format.jsonl",
+          "sha256": "b3f8a365f1a55fdb2958d0fded77cdb5108a2daae446bc7c2b1d6f6a0f1999b9"
+        },
+        {
+          "path": "records/responses.jsonl",
+          "sha256": "08309beb6597664e60a916c7a97fb9874f91dc34eb33cc149616f61276d6a20c"
+        }
+      ],
+      "locator": "(run_id, step, response_key); old format via source answer_key",
+      "mapping": "Count stored response_token_ids with original EOS convention. Keep exact mask width and half-open one intervals. Transfer archived parser labels.",
+      "omitted_fields": "Generated texts, token-ID arrays, checkpoint target version, dispatch fields, original backend IDs, parser answer and ground truth.",
+      "units": "length counts returned IDs; loss_mask_tokens counts ones of archived mask. Stored mask extent is distinct from output cap. Reward is binary."
+    },
+    "data/requests.csv": {
+      "inputs": [
+        {
+          "path": "evidence/runs/queue-theta0-seed42/series.json",
+          "sha256": "396c6d8af1f5e50097045167bf26b4882fef4acb2520d1f2d1d72a0922b99a95"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed42/series.json",
+          "sha256": "5184ce9e0c8d30973c1afb56290e0c50829b54031187e6dede65f7cb932eab73"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed42/series.json",
+          "sha256": "184cb713eee71d620fb98f67231573ae0451533811a57dbad337d501e5430d77"
+        },
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed42/phases.jsonl",
+          "sha256": "727cde65b68e24ea38c5b0a38696c96e374399ca03cadb7441d0e462c949e63b"
+        },
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed42/phases.jsonl",
+          "sha256": "4c30e231aaf66ced9ff23faeaf1e03a469a6dbd14b021a42f6f854afead73acc"
+        },
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed42/phases.jsonl",
+          "sha256": "ddc18d7f7995cc6470056df152dee4aadbc5200ae7097ee6ae032df793a588c1"
+        },
+        {
+          "path": "records/f6_requests.jsonl",
+          "sha256": "c28929ec4f0c5db4a9d415827ba948e1b0971c3ac02ed8e2f59c99268498bd87"
+        },
+        {
+          "path": "records/responses.jsonl",
+          "sha256": "08309beb6597664e60a916c7a97fb9874f91dc34eb33cc149616f61276d6a20c"
+        }
+      ],
+      "locator": "(run_id, local_step, response_key), raw join via answer_key",
+      "mapping": "Keep exact integer engine timestamps; domain ID is SHA256 of compact JSON list [boot_id, clock, monotonic_offset_ns] compared against trainer and reward. Source verifier checks dispatch and UTC anchor.",
+      "omitted_fields": "UTC estimates, host identifiers, reward spans, request IDs and repeated labels.",
+      "units": "monotonic ns integers"
+    },
+    "data/timers.csv": {
+      "inputs": [
+        {
+          "path": "evidence/runs/01_ar_theta0_20261119_233910_NhqNI9/block_command_wall.json",
+          "sha256": "c43883160f55efd2f814b0c17986c44582f8680524dd077ca2ca362b4fd1e4a1"
+        },
+        {
+          "path": "evidence/runs/01_ar_theta0_20261119_233910_NhqNI9/initialization.json",
+          "sha256": "2113ba984c88de27347aea1c9fbada83aa87d0160b6b0924a3333a42413f6713"
+        },
+        {
+          "path": "evidence/runs/01_ar_theta0_20261119_233910_NhqNI9/series.json",
+          "sha256": "3cec31cd71646a0d5f44105796586fa9280027b8e8a4677bfde4b61171e83f59"
+        },
+        {
+          "path": "evidence/runs/02_ar_theta200_20261119_235136_kJqmPW/block_command_wall.json",
+          "sha256": "bf29f4c61b4ca845ce079a5a3fb30f1bbcce99047e322be1013c550c20edcaec"
+        },
+        {
+          "path": "evidence/runs/02_ar_theta200_20261119_235136_kJqmPW/initialization.json",
+          "sha256": "c0f7d3dd69a800c613f0701426b6f36debe5f2ce010aac76f2cd2a519d77e9b2"
+        },
+        {
+          "path": "evidence/runs/02_ar_theta200_20261119_235136_kJqmPW/series.json",
+          "sha256": "ef1f21c5b450d85a33b83e5f52eabcf31017a5382ebf9cebbccb8a381f305bab"
+        },
+        {
+          "path": "evidence/runs/03_ar_theta450_20261120_000431_9GsM1P/block_command_wall.json",
+          "sha256": "a5005d3d279828978baec41e2d615d40e608c24eab49dcabb192f6ff0cf9d40b"
+        },
+        {
+          "path": "evidence/runs/03_ar_theta450_20261120_000431_9GsM1P/initialization.json",
+          "sha256": "a125a9ab11f409e23d200fae7b2680ececab17353d56dc855ce84eccde7527f3"
+        },
+        {
+          "path": "evidence/runs/03_ar_theta450_20261120_000431_9GsM1P/series.json",
+          "sha256": "478241a54a6a3fa9fbb3247ff5a42aae42eb425753178a9c63f64f683cc563d4"
+        },
+        {
+          "path": "evidence/runs/04_dspark_theta200_20261120_001734_tGYiRS/block_command_wall.json",
+          "sha256": "8dccbf06917484b0ec30336780e01fcd9c89ac815e1aa8b5a54034ef52c09bf2"
+        },
+        {
+          "path": "evidence/runs/04_dspark_theta200_20261120_001734_tGYiRS/initialization.json",
+          "sha256": "277147564ec679006ce1b7a664f738d30c56e4739bfc732ccd792c9269d2acff"
+        },
+        {
+          "path": "evidence/runs/04_dspark_theta200_20261120_001734_tGYiRS/series.json",
+          "sha256": "c545586a649f4e1ba8dfbf9487a83c13ec866904e5f759ad8da74813e0d42817"
+        },
+        {
+          "path": "evidence/runs/05_dspark_theta450_20261120_002501_StLNTq/block_command_wall.json",
+          "sha256": "f86a6bebd8d5cc4d7f8452f53e2b7614a09edd8f4fae18e618443c42c240cc87"
+        },
+        {
+          "path": "evidence/runs/05_dspark_theta450_20261120_002501_StLNTq/initialization.json",
+          "sha256": "e5c709affafa1e4f68253f7c309aa8315ab720052ac0427387ac5d32578efa09"
+        },
+        {
+          "path": "evidence/runs/05_dspark_theta450_20261120_002501_StLNTq/series.json",
+          "sha256": "e961727df5a2fae3c20a34519abbcbb5a486fd77537e918f3c65cc1013e819f4"
+        },
+        {
+          "path": "evidence/runs/06_dspark_theta0_20261120_003204_26oVIz/block_command_wall.json",
+          "sha256": "8618f73432d12fedc60320e02bc21567ed27708b7539ddaf39aae6e73ca82fa4"
+        },
+        {
+          "path": "evidence/runs/06_dspark_theta0_20261120_003204_26oVIz/initialization.json",
+          "sha256": "47d5823980590460e927ba1152e1fdc46a4e255d2ee8c04c83bbcc2cd9123a02"
+        },
+        {
+          "path": "evidence/runs/06_dspark_theta0_20261120_003204_26oVIz/series.json",
+          "sha256": "6ef5d564ce81d8e63262d3fad0428448db59e0d5a33396d0ca4168bc76502668"
+        },
+        {
+          "path": "evidence/runs/07_deepspec_theta450_20261120_003912_xlpgXr/block_command_wall.json",
+          "sha256": "f5f2d04fa67e7449f5aafc72690b2c166f320da35bddcb12d50b1fb7fcf180fb"
+        },
+        {
+          "path": "evidence/runs/07_deepspec_theta450_20261120_003912_xlpgXr/initialization.json",
+          "sha256": "d593522971780c225f78738db8eeab44c241dd1179ee964ccccba1133abc2ff7"
+        },
+        {
+          "path": "evidence/runs/07_deepspec_theta450_20261120_003912_xlpgXr/series.json",
+          "sha256": "562137c0899bb5ac3a60e8ca11b521574e5c74ef2a01ed6921e3df457208e60b"
+        },
+        {
+          "path": "evidence/runs/08_deepspec_theta0_20261120_004646_byKNuD/block_command_wall.json",
+          "sha256": "35305bf870aa38d7b61120cb067cd996a8c357ecc01261ebcd9adc5df3ea8366"
+        },
+        {
+          "path": "evidence/runs/08_deepspec_theta0_20261120_004646_byKNuD/initialization.json",
+          "sha256": "a4247a95e7a6bf0d3533b685aec370a852a686b42943ac1a84409baba54260ab"
+        },
+        {
+          "path": "evidence/runs/08_deepspec_theta0_20261120_004646_byKNuD/series.json",
+          "sha256": "87393aa824514fbc3ab2f9dfda50439727f6bf006346146da09f834ea5b65339"
+        },
+        {
+          "path": "evidence/runs/09_deepspec_theta200_20261120_005404_WsGKF8/block_command_wall.json",
+          "sha256": "fea19ecf67d53fc9c2488226f472ad6cc1ebe16d307cd4c31afc95644b27185d"
+        },
+        {
+          "path": "evidence/runs/09_deepspec_theta200_20261120_005404_WsGKF8/initialization.json",
+          "sha256": "b2a85acc3ed30af1ebe1378bbcf626fc26873b8f3df93d0c5fba1cef2b3f4a02"
+        },
+        {
+          "path": "evidence/runs/09_deepspec_theta200_20261120_005404_WsGKF8/series.json",
+          "sha256": "4b90ceea092bcbf6960340f269ba2c331d09c6f4ba8ab9932c3426ab66b5e24b"
+        },
+        {
+          "path": "evidence/runs/10_zlab_theta0_20261120_010108_yfbHQa/block_command_wall.json",
+          "sha256": "7d972c7f5dd46cb3acb0086a05dafd0d6f244122b0299160386dacb88f80428a"
+        },
+        {
+          "path": "evidence/runs/10_zlab_theta0_20261120_010108_yfbHQa/initialization.json",
+          "sha256": "adcbf79470abe5028bbc735a7a843a77248cfe47c9bb3515680a230538711e0a"
+        },
+        {
+          "path": "evidence/runs/10_zlab_theta0_20261120_010108_yfbHQa/series.json",
+          "sha256": "5d4fe6c2c929af21b79c9ea142e080421eae89ceabecbbdf60e2ca1535fec131"
+        },
+        {
+          "path": "evidence/runs/11_zlab_theta200_20261120_010841_LiYSZP/block_command_wall.json",
+          "sha256": "127488682b1d1c8adf0c50d6303e9d35005072b3cc766488daab2c3551945552"
+        },
+        {
+          "path": "evidence/runs/11_zlab_theta200_20261120_010841_LiYSZP/initialization.json",
+          "sha256": "35bb9823ab9b4c4e9cc8912552a0446febf6675d04af9bb1d85bd8fe243a6c6d"
+        },
+        {
+          "path": "evidence/runs/11_zlab_theta200_20261120_010841_LiYSZP/series.json",
+          "sha256": "a43eead0ff176f87338e4cff985fd2851a9a0cbcd7107c1bb8ea22078cdd69a3"
+        },
+        {
+          "path": "evidence/runs/12_zlab_theta450_20261120_011604_XvLcab/block_command_wall.json",
+          "sha256": "1e293c042586a38c145f520d6b418de2c3cdf4972bf17d0629cce403c032fedc"
+        },
+        {
+          "path": "evidence/runs/12_zlab_theta450_20261120_011604_XvLcab/initialization.json",
+          "sha256": "34a2896265172307505b9c01d11d6e3d29d1734262e0e3411047e772e3426315"
+        },
+        {
+          "path": "evidence/runs/12_zlab_theta450_20261120_011604_XvLcab/series.json",
+          "sha256": "5a78c3993f2c9f2d1ee690917556e108c32bc99bebc98ed92de31212ec01f6d1"
+        },
+        {
+          "path": "evidence/runs/13_eagle3_theta200_20261120_012330_EFX3PK/block_command_wall.json",
+          "sha256": "2fb69d0e6c705dd918a673591797702acd69ffe243c1ceb1090415a90708a71d"
+        },
+        {
+          "path": "evidence/runs/13_eagle3_theta200_20261120_012330_EFX3PK/initialization.json",
+          "sha256": "62fdf560b14244f5cbf127039980a9939b8774b258d9e6a8f29752b3b82984f0"
+        },
+        {
+          "path": "evidence/runs/13_eagle3_theta200_20261120_012330_EFX3PK/series.json",
+          "sha256": "bd18f9927c06f9288683e20f0370bb82b39f6d18c12e40229b1268746e8c475a"
+        },
+        {
+          "path": "evidence/runs/14_eagle3_theta450_20261120_013107_EB6hVx/block_command_wall.json",
+          "sha256": "5e1d2f695fdfe7533ac178aada84484c8dd4122c26def6b4e26f1cbcd5c88416"
+        },
+        {
+          "path": "evidence/runs/14_eagle3_theta450_20261120_013107_EB6hVx/initialization.json",
+          "sha256": "a5cb592f763182151aa9e1e19fae5a6f6be8539382f372a2b61be9d0f4c5596a"
+        },
+        {
+          "path": "evidence/runs/14_eagle3_theta450_20261120_013107_EB6hVx/series.json",
+          "sha256": "77297293fae78df2cc9adb4538d0064f44a0cd1fd7aed0460a288e48e13f9003"
+        },
+        {
+          "path": "evidence/runs/15_eagle3_theta0_20261120_013857_m2uchb/block_command_wall.json",
+          "sha256": "a4b3f919c6f832e9a51e3d62b7a035cf4eb0d729997229e142327389030e3665"
+        },
+        {
+          "path": "evidence/runs/15_eagle3_theta0_20261120_013857_m2uchb/initialization.json",
+          "sha256": "55960db673e259d034981b6b8d6d2b05aeda10edfd6c1cd04757d3f366ddc1a6"
+        },
+        {
+          "path": "evidence/runs/15_eagle3_theta0_20261120_013857_m2uchb/series.json",
+          "sha256": "23b0c885916820f1c49d9fbd48b85d891d9ef44b9f7dcad8eabf9d28487f62da"
+        },
+        {
+          "path": "evidence/runs/16_ngram_theta450_20261120_014648_vaYyvQ/block_command_wall.json",
+          "sha256": "fc963c76dad490c90d451eaab1d1d14710ea6b77f103d9d0cfa37c8c830b5b93"
+        },
+        {
+          "path": "evidence/runs/16_ngram_theta450_20261120_014648_vaYyvQ/initialization.json",
+          "sha256": "29fc5345fc13d3b701ebdd8418ab05c96895439c2ba51eb93ce22ca82cfcac2e"
+        },
+        {
+          "path": "evidence/runs/16_ngram_theta450_20261120_014648_vaYyvQ/series.json",
+          "sha256": "eea650a399392a97af9834b34475461d35ab6fddd8f35ee68062b2359843d874"
+        },
+        {
+          "path": "evidence/runs/17_ngram_theta0_20261120_015759_V08zOE/block_command_wall.json",
+          "sha256": "8dffe8402173b63eb24b7a69bd152d7341a4dad0e7e238c6d1ebbed652b19db7"
+        },
+        {
+          "path": "evidence/runs/17_ngram_theta0_20261120_015759_V08zOE/initialization.json",
+          "sha256": "5143ed03c08c9f4fcbdc12a758c90c5ce79a068518888901eebe61470a5f1c06"
+        },
+        {
+          "path": "evidence/runs/17_ngram_theta0_20261120_015759_V08zOE/series.json",
+          "sha256": "37131868fb725caa5dcdfba204e1af705ca14b0408041fe1e44701779315a166"
+        },
+        {
+          "path": "evidence/runs/18_ngram_theta200_20261120_020851_ggmjjm/block_command_wall.json",
+          "sha256": "adba97568e34ae7a9266b7331a034ada71d06587a2eaf0164838c34c2c2982a4"
+        },
+        {
+          "path": "evidence/runs/18_ngram_theta200_20261120_020851_ggmjjm/initialization.json",
+          "sha256": "7154fb02281d18d74898f51eebf16b0472bd125bca496fffbeab5081bf2d59b9"
+        },
+        {
+          "path": "evidence/runs/18_ngram_theta200_20261120_020851_ggmjjm/series.json",
+          "sha256": "8df8ed0a3e1971d2bcf498255dde8c9ded5835a444910f0d6ff75eb3c64e6d07"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN/block_command_wall.json",
+          "sha256": "a0194d41a08a37d94f1288150d0e27a497aca032bd3e98e1cf44f3c3456c63aa"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN/initialization.json",
+          "sha256": "dce041aee97ea819d099dd609745c3d00a0a0b89be3f2e6e20baf02f47e865b2"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN/series.json",
+          "sha256": "4b440d495e3cc42876d8268bf07762472c9024371e1efd6fe97126a9f282d6af"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y/block_command_wall.json",
+          "sha256": "daaa4e0eaf00f0a76787655e9515d988b0b02dac494e028e7ba1cc29154cf0da"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y/initialization.json",
+          "sha256": "82f98d0dbdc83d37c80b30a7567f2cf80ec720ca3b85e51115f1c87545b2c208"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y/series.json",
+          "sha256": "1d336e7bf0dbb7de7f2211715812120be389e9cb193ad50d081d465935ea42ca"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX/block_command_wall.json",
+          "sha256": "33466182e2910145b3f494e88ecf637a58994b77dcab52c01cde7beedafe5ae2"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX/initialization.json",
+          "sha256": "f60ff02c8bfa088dde2bf09c959ebd326d8127116d2bf4d1d82fa1b255e0b1f9"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX/series.json",
+          "sha256": "22eb90303930dcfbb8850b2b5e1ecf29ba49de3df6bfa0ad463eb74d100db35b"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj/block_command_wall.json",
+          "sha256": "565533b1986d2557bea174d1927074a8639fac3aea929b7f561843e952e6ef8c"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj/initialization.json",
+          "sha256": "a64e5234c3f6677ea6f39570d78cedffcd967d9ea7dc738d22ef95bfecf66457"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj/series.json",
+          "sha256": "57cd3850b06a65d8d3db6ab9a4ce582d0ec2542529c78cf38a0db25aaee0506e"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN/command_wall.json",
+          "sha256": "5e97cdd0b6a13a72bfe3a579ae78d0b786a5be5e891d2d3ca1079d40f52e9101"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN/initialization.json",
+          "sha256": "6f92b85a10d3a1eb6e759df24bae6b0236ce72a3d2c66eb7bf89eefbcc023f39"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN/series.json",
+          "sha256": "85d3a777a0bbfddbbacfb91f9db81ee31d523227d44b9bf85c01a9e63d7d0886"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6/command_wall.json",
+          "sha256": "327b54ece5cc293d97c13126c98381e9b90ce7e91df9fe7b98d18a7d2a0bbe56"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6/initialization.json",
+          "sha256": "55cc9e77b85791252db07b95021f6d47b21f26b30729f48d75c7c8d572f638f0"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6/series.json",
+          "sha256": "f54808e7d7f8b79d3c2a5e8265c97a45b8ee456028af7f1047e6d50039c6895a"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2/block_command_wall.json",
+          "sha256": "757b607f846677a4cf6420d00dc92951151dbf45a92a6292c39ea674b3e44fe6"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2/initialization.json",
+          "sha256": "3e4385a702629ef03920bf350610ce75079c6e53e66c9bbdd6922a4ae1971de9"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2/series.json",
+          "sha256": "24406c24a0c30e9b53b3a159f33e983248b03de5007633910f2d3b92d062c8f9"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc/block_command_wall.json",
+          "sha256": "e28464aebe3596b8d3e1dac867c6ff7d8b5a80ce8685af7f2f65e2f33f062652"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc/initialization.json",
+          "sha256": "e685624d3063ccca1dec396485964b0018269b6a4fb1f5ac94617cbab1dae4c0"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc/series.json",
+          "sha256": "34845f541a64b2c5469e9c9cb90346ef65c85d1223520fe15eafe3860539c2cc"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV/block_command_wall.json",
+          "sha256": "4debc5b05558dfc70628737551cdfa15f3f66f5b4144f3c1471bdbb19a3ef84f"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV/initialization.json",
+          "sha256": "8e593a21efe598b7603c54b4188962abbb67307bd526a35e7effc7ce26173015"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV/series.json",
+          "sha256": "4f95258bddf0bfb4373f8e5951c540403a3bb2e1a8091047b602fd80c6e42c7b"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z/block_command_wall.json",
+          "sha256": "72ba99c3ba01e3ed5a66b027159b8d32e1ff5769392a064e0fd698e16e83bc83"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z/initialization.json",
+          "sha256": "77d0950d9955f28b4e0650c3e55a7483efefd2094544cf7430b8abbb79a0c35f"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z/series.json",
+          "sha256": "709dec5c1795660696adf4d77eea8c5cc7e2f60bbf87ed38894718d2101972bf"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed42/initialization.json",
+          "sha256": "5b34d273f44ef8a58779c089fc2983570648114d874c38af60dab6aed998fd57"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed42/series.json",
+          "sha256": "396c6d8af1f5e50097045167bf26b4882fef4acb2520d1f2d1d72a0922b99a95"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed43/initialization.json",
+          "sha256": "4f6f489561c39d8cdfae1dd68f93f185ca4e6d590ad638f6efff4125d40299bd"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed43/series.json",
+          "sha256": "5a31b8d7fcbb3e7e65d3eaaa867c0d4fa0970cece4a817737f44b901ce3b3ca7"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed44/initialization.json",
+          "sha256": "e85f3a519effca88829118a3a7a51bb94ee2b3e442fc3a259468f654f20b2f9a"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed44/series.json",
+          "sha256": "adbd6c785114858671c8f7460c6d9bf65d6167e305e76a3726e7e11924200f97"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed45/initialization.json",
+          "sha256": "6f8fe791dd7c411b86f578b1a730e30bff9dc69483a591fb4c08543648685abf"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed45/series.json",
+          "sha256": "40a5d4bf30cd5debf4633fe7cf20eeda65da007ec07d9f40b39fa16eada8f3e2"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed46/initialization.json",
+          "sha256": "fae669e60ae3e7680599d6915c33d8a2bfca4782c8f71e9c5ea21bb126072e29"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed46/series.json",
+          "sha256": "3a7169a71b16241f365b01e566549744e63faa9e299d80f5f40c600d05221834"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed42/initialization.json",
+          "sha256": "b195da05643d8b2ea5fa2ca3df9d32a71a3be7ea3d2b65260db2cdb3abb23557"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed42/series.json",
+          "sha256": "5184ce9e0c8d30973c1afb56290e0c50829b54031187e6dede65f7cb932eab73"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed43/initialization.json",
+          "sha256": "7a3818f94bb3d048e618905f6b66276044e40f57936f475d846dbec7ee165d66"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed43/series.json",
+          "sha256": "a1e47389e9a47d4eed1c776633820c65009cf08c30885aba4bca677400f0e166"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed44/initialization.json",
+          "sha256": "c2beb1c1cbf961f7d0bed69fd5eebce218bf761094e6e3456b309aca0787466d"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed44/series.json",
+          "sha256": "64503772d674332cf4ef583ad509852d2b56a2a287c152333eb6b2b691abef3d"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed45/initialization.json",
+          "sha256": "864f3f0dca283a932a61e22df3246d3cdcf46986366237e8f060f9492d76b77a"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed45/series.json",
+          "sha256": "b5f2c9d123e841cef30bc2c0ade2d6ca39800957bad0c1edb0f464fabe1be50e"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed46/initialization.json",
+          "sha256": "85b42ba5c247c2dac2e216e9ed953b9793e53b3a2c089b9d69685faa91dcd5cd"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed46/series.json",
+          "sha256": "aed435e9dc4145b807f94154b2637821c29420385a94f3d11386dbb4d0a6b20f"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed42/initialization.json",
+          "sha256": "e5dac0366329d006fdf81993be37d645a146b55805ec19f80163530d549974e9"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed42/series.json",
+          "sha256": "184cb713eee71d620fb98f67231573ae0451533811a57dbad337d501e5430d77"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed43/initialization.json",
+          "sha256": "d05ee345585c758ec31a943a260cc5723949d92ae39afaaaf6e5598d8056950c"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed43/series.json",
+          "sha256": "3920cc5acb73ce068f4595468d06567ec4ea9dc617a407a1192ea5033a4e4345"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed44/initialization.json",
+          "sha256": "e4976115e518667a87ef5511faa27d09e0590fa3cc3bd212749e02ca5d810c08"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed44/series.json",
+          "sha256": "b948680852dd94dc2d71b714ca74e4d73dfa88f5bdbcfac01f54c470de9e59d2"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed45/initialization.json",
+          "sha256": "2fb7f0f356d07e0921e4966a5bfaa7367ae7d0f7f0175e83f43af5e5eec09df6"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed45/series.json",
+          "sha256": "03fc5e0dc4f1db27c6ea90fce94b10117f1565ecb9602a3dce69cb02591ed800"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed46/initialization.json",
+          "sha256": "adbe02f0e73b76006c7f6fd55a9f525f378b2d69a35abf854b31cdf23f69a80b"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed46/series.json",
+          "sha256": "74fdd7fef309963f9d8cbf045ac0fe479205b9064b07bedfcec4d4efbed91cbc"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl/block_command_wall.json",
+          "sha256": "be502fe367f044082dca99f87ba031082a5208052b9d64cb2faaa6fe251ea92e"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl/initialization.json",
+          "sha256": "94c4cdb9f567b38480333c6e352142c52d0f1da6beb4c4d191b7ba1b14f53e5a"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl/series.json",
+          "sha256": "4d9fe81c86a3f874618ae55f81313d6a367536b7f2f411ea8b1d65849d9c27e2"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu/block_command_wall.json",
+          "sha256": "1bdd3c00704e8e3b3fb9dfa9831a5c72871b5cddc093906e4ae50e17a02fac9d"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu/initialization.json",
+          "sha256": "9e3ce62d1e404871549849b232e3bd5b489d35398017d481c5b75e972a657e01"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu/series.json",
+          "sha256": "db8c9178ddba41bf4a54bbf135064850c3ad852bd44c7ebc5da1d71f8fa2a143"
+        },
+        {
+          "path": "records/runs.jsonl",
+          "sha256": "f380d23ea2ca5b72704919db1f0108aae2edc4d0b341603b5c3cd5e3c2847064"
+        },
+        {
+          "path": "records/steps.jsonl",
+          "sha256": "7a90a4a41ae38779088d1b63bd137e3e8f5e3786898673407687cb6c805eab13"
+        }
+      ],
+      "locator": "(run_id, kind, step)",
+      "mapping": "Copy direct timers, exact scope. Emit explicit unverified N/A for missing AR command wall.",
+      "omitted_fields": "Raw argv, original timer/process IDs, and full series event metadata.",
+      "units": "wall_s in seconds"
+    },
+    "data/settings.csv": {
+      "inputs": [
+        {
+          "path": "evidence/runs/01_ar_theta0_20261119_233910_NhqNI9/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/01_ar_theta0_20261119_233910_NhqNI9/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/01_ar_theta0_20261119_233910_NhqNI9/prepared.json",
+          "sha256": "5e5a23c29ac5baf3c482702e5310193af9ccc37b4f2852e9f222e04d0290a1d5"
+        },
+        {
+          "path": "evidence/runs/01_ar_theta0_20261119_233910_NhqNI9/resolved_config.yaml",
+          "sha256": "ab06b13ad34b0be2f4305b9a511dea339129d9d9aab987ec9576e7d2070f2168"
+        },
+        {
+          "path": "evidence/runs/02_ar_theta200_20261119_235136_kJqmPW/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/02_ar_theta200_20261119_235136_kJqmPW/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/02_ar_theta200_20261119_235136_kJqmPW/prepared.json",
+          "sha256": "7d78deda8ee4308fb3b13f4fb75b23cec545c014eeb94669c8857b59b8dbfdb2"
+        },
+        {
+          "path": "evidence/runs/02_ar_theta200_20261119_235136_kJqmPW/resolved_config.yaml",
+          "sha256": "3369df3837246488dbc1cf9fffc63c45f41ba0bfd4f42d0f0af48674c06f0ffd"
+        },
+        {
+          "path": "evidence/runs/03_ar_theta450_20261120_000431_9GsM1P/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/03_ar_theta450_20261120_000431_9GsM1P/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/03_ar_theta450_20261120_000431_9GsM1P/prepared.json",
+          "sha256": "4b1ded963a86bf506a67e7a39cb9cf5754cb05447a6e2e447b204c99771b87d2"
+        },
+        {
+          "path": "evidence/runs/03_ar_theta450_20261120_000431_9GsM1P/resolved_config.yaml",
+          "sha256": "cedadbee41b3069291d6297937eb6c24439a071d39abe775a6b87e247f3d2721"
+        },
+        {
+          "path": "evidence/runs/04_dspark_theta200_20261120_001734_tGYiRS/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/04_dspark_theta200_20261120_001734_tGYiRS/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/04_dspark_theta200_20261120_001734_tGYiRS/prepared.json",
+          "sha256": "f7debe163a56a8427b36de278ffdfa877d2c8ad93daf0fd2e35054ac6a8bb104"
+        },
+        {
+          "path": "evidence/runs/04_dspark_theta200_20261120_001734_tGYiRS/resolved_config.yaml",
+          "sha256": "d9e44afb0a6ac5d836e0dd61f738e8854b0358e05942cb5a8ce094347f59190d"
+        },
+        {
+          "path": "evidence/runs/05_dspark_theta450_20261120_002501_StLNTq/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/05_dspark_theta450_20261120_002501_StLNTq/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/05_dspark_theta450_20261120_002501_StLNTq/prepared.json",
+          "sha256": "441cccf75504e6397171b0703fa1df9ae59d8284fd7b21e6f75d9adee2598aed"
+        },
+        {
+          "path": "evidence/runs/05_dspark_theta450_20261120_002501_StLNTq/resolved_config.yaml",
+          "sha256": "99584cc2548e49e7fb632a4bef0df3811b6dd6e4c2ae2f289a2465abd783b867"
+        },
+        {
+          "path": "evidence/runs/06_dspark_theta0_20261120_003204_26oVIz/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/06_dspark_theta0_20261120_003204_26oVIz/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/06_dspark_theta0_20261120_003204_26oVIz/prepared.json",
+          "sha256": "06c78939bdc7169d61f6aac07cf7ae885b2e580ca7c360814aafc59e92d34c09"
+        },
+        {
+          "path": "evidence/runs/06_dspark_theta0_20261120_003204_26oVIz/resolved_config.yaml",
+          "sha256": "1b8dd55870c632dea869594a536178c3ae8edd4fe0092753dab48023351893de"
+        },
+        {
+          "path": "evidence/runs/07_deepspec_theta450_20261120_003912_xlpgXr/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/07_deepspec_theta450_20261120_003912_xlpgXr/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/07_deepspec_theta450_20261120_003912_xlpgXr/prepared.json",
+          "sha256": "6ce76ed8bbbeb500093b8e0a5b7d9929bfa09b953ba7641b01ea71cc5733ef98"
+        },
+        {
+          "path": "evidence/runs/07_deepspec_theta450_20261120_003912_xlpgXr/resolved_config.yaml",
+          "sha256": "15d2d4e045b72e5fdfe7229045fedd6abea4913c68d57303d7687bac62e2bd3d"
+        },
+        {
+          "path": "evidence/runs/08_deepspec_theta0_20261120_004646_byKNuD/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/08_deepspec_theta0_20261120_004646_byKNuD/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/08_deepspec_theta0_20261120_004646_byKNuD/prepared.json",
+          "sha256": "23b53c34e01b5424a888c0f57d8bb20aeb235d0c2b42250519cef16bba3c30f9"
+        },
+        {
+          "path": "evidence/runs/08_deepspec_theta0_20261120_004646_byKNuD/resolved_config.yaml",
+          "sha256": "3edfd5daa190d03b84f77f839bab7c871403b9acfca7b9043fa0df578ecb1c8c"
+        },
+        {
+          "path": "evidence/runs/09_deepspec_theta200_20261120_005404_WsGKF8/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/09_deepspec_theta200_20261120_005404_WsGKF8/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/09_deepspec_theta200_20261120_005404_WsGKF8/prepared.json",
+          "sha256": "74d98c8393e4c71db9dd012d3d79c3ab3d922e9cc689927c9b4fcfae5e4a0608"
+        },
+        {
+          "path": "evidence/runs/09_deepspec_theta200_20261120_005404_WsGKF8/resolved_config.yaml",
+          "sha256": "8691005fa5c0d76c01771ed3200c0de7bd99753348dc2bf6cf98dfe08bb89539"
+        },
+        {
+          "path": "evidence/runs/10_zlab_theta0_20261120_010108_yfbHQa/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/10_zlab_theta0_20261120_010108_yfbHQa/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/10_zlab_theta0_20261120_010108_yfbHQa/prepared.json",
+          "sha256": "a30c7834c04122b94c9ed280ecad6d401b1c469b11f59d15a8baa50a2e135cef"
+        },
+        {
+          "path": "evidence/runs/10_zlab_theta0_20261120_010108_yfbHQa/resolved_config.yaml",
+          "sha256": "8b586dcb747ff593c84b7e3e06863b3836ab17e4aec20fb20aa1daac0bbe22e5"
+        },
+        {
+          "path": "evidence/runs/11_zlab_theta200_20261120_010841_LiYSZP/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/11_zlab_theta200_20261120_010841_LiYSZP/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/11_zlab_theta200_20261120_010841_LiYSZP/prepared.json",
+          "sha256": "815ec8a217323fc347b7aaf227b3fe0acaac50a5f1e19a191c97bdf8779ed5ee"
+        },
+        {
+          "path": "evidence/runs/11_zlab_theta200_20261120_010841_LiYSZP/resolved_config.yaml",
+          "sha256": "a693cad0279097f53fd50b889e19f0088a95b2470d3eb5194d00b97fa0901d7f"
+        },
+        {
+          "path": "evidence/runs/12_zlab_theta450_20261120_011604_XvLcab/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/12_zlab_theta450_20261120_011604_XvLcab/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/12_zlab_theta450_20261120_011604_XvLcab/prepared.json",
+          "sha256": "1e512625246ed0923ae13ba0e2a4c643e458eb2fa2760d0aefcd3d1e53105809"
+        },
+        {
+          "path": "evidence/runs/12_zlab_theta450_20261120_011604_XvLcab/resolved_config.yaml",
+          "sha256": "6360f4494e586b60c498c06c1b7734c11467b330ec2e40a1b002352fbbdd4e28"
+        },
+        {
+          "path": "evidence/runs/13_eagle3_theta200_20261120_012330_EFX3PK/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/13_eagle3_theta200_20261120_012330_EFX3PK/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/13_eagle3_theta200_20261120_012330_EFX3PK/prepared.json",
+          "sha256": "694c9ffdaf4575e198fa81f762aade19de52e5069f847e0ff6deb19f432b3b13"
+        },
+        {
+          "path": "evidence/runs/13_eagle3_theta200_20261120_012330_EFX3PK/resolved_config.yaml",
+          "sha256": "ed1ec743df7e0a746ddcf01bb533a6dd2a7a7360e2c8228156446660eb0f27a4"
+        },
+        {
+          "path": "evidence/runs/14_eagle3_theta450_20261120_013107_EB6hVx/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/14_eagle3_theta450_20261120_013107_EB6hVx/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/14_eagle3_theta450_20261120_013107_EB6hVx/prepared.json",
+          "sha256": "8e9e481f5e68b58714b822be38747c1209226846ffaa1236abdbd5c6c9e5038e"
+        },
+        {
+          "path": "evidence/runs/14_eagle3_theta450_20261120_013107_EB6hVx/resolved_config.yaml",
+          "sha256": "f84b77d84b4012fb8c2241a77e04edb199ae91371377255b7a5c56e21445a02d"
+        },
+        {
+          "path": "evidence/runs/15_eagle3_theta0_20261120_013857_m2uchb/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/15_eagle3_theta0_20261120_013857_m2uchb/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/15_eagle3_theta0_20261120_013857_m2uchb/prepared.json",
+          "sha256": "ad58881e7fda478d21fe043b60560aa1bd09b18fa145da1ed247523614c00afc"
+        },
+        {
+          "path": "evidence/runs/15_eagle3_theta0_20261120_013857_m2uchb/resolved_config.yaml",
+          "sha256": "fbc614577a5f99135c008af867e1325f3d2b48084f2f68083d93a785fbb43770"
+        },
+        {
+          "path": "evidence/runs/16_ngram_theta450_20261120_014648_vaYyvQ/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/16_ngram_theta450_20261120_014648_vaYyvQ/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/16_ngram_theta450_20261120_014648_vaYyvQ/prepared.json",
+          "sha256": "1deb70391cf168387fbc9b5d4d7f686e35eb26ba8eee09d652e8cc8c5a49bc6e"
+        },
+        {
+          "path": "evidence/runs/16_ngram_theta450_20261120_014648_vaYyvQ/resolved_config.yaml",
+          "sha256": "18a9c150cb53864023a7f7656bc756ba5f61f91e9aba3f45bd8f2993c20ea441"
+        },
+        {
+          "path": "evidence/runs/17_ngram_theta0_20261120_015759_V08zOE/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/17_ngram_theta0_20261120_015759_V08zOE/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/17_ngram_theta0_20261120_015759_V08zOE/prepared.json",
+          "sha256": "4d27edac0cb17b70b068465f272cd9eddc62903801ce9975d8d9c6141cc3e142"
+        },
+        {
+          "path": "evidence/runs/17_ngram_theta0_20261120_015759_V08zOE/resolved_config.yaml",
+          "sha256": "8b36bd52bfd16ece5f8f378c305a21ffb601b11e235d9f751b89774dd7eeb257"
+        },
+        {
+          "path": "evidence/runs/18_ngram_theta200_20261120_020851_ggmjjm/hardware.json",
+          "sha256": "8292cea2afd53cc43bed8b1489b3c5c6b0e18ea0566988b239fddda000a6c111"
+        },
+        {
+          "path": "evidence/runs/18_ngram_theta200_20261120_020851_ggmjjm/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/18_ngram_theta200_20261120_020851_ggmjjm/prepared.json",
+          "sha256": "671ce0ce3dc5179c3ce88c514e02332910555403ec6f8b864c37633f1e1f7f33"
+        },
+        {
+          "path": "evidence/runs/18_ngram_theta200_20261120_020851_ggmjjm/resolved_config.yaml",
+          "sha256": "007293379719bc6433cf1e1b0a094fc88f511508f6517e94c2a54fb58966a1d9"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN/prepared.json",
+          "sha256": "af548432058c3278cd6eda937d6acb243fd8792c84642e49e69965d481f58caa"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN/resolved_config.yaml",
+          "sha256": "b15d93a243fa7aeea00330b79e8530a7034520f3aa6d1dfd48550b0e92e5cea0"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y/hardware.json",
+          "sha256": "bdbe65c637acc4c509b1377aba2e6116cda3af755709231c7a2be28915fc1ef5"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y/prepared.json",
+          "sha256": "9adeff9d2c8c9331c561108630c1779b3477a7b1c6e82d4a3c319e45e7cef793"
+        },
+        {
+          "path": "evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y/resolved_config.yaml",
+          "sha256": "f49a6b585429b2cf9a8095f52ca9cfda9a4ac414f44e82682ef6444d087b9be8"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX/hardware.json",
+          "sha256": "9071f32c0fd92545f1611af3088e08b86d1ffa478a8a4026a502c9e04900441e"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX/prepared.json",
+          "sha256": "d9d927443df6abb2ab20c1d071b364087443bcce758a35e78159acf2b5c619f8"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX/resolved_config.yaml",
+          "sha256": "fd4c98b79d5dfe79665145dd5b1dc86cb9dcdc996c6edc526f0065f58a980f21"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj/hardware.json",
+          "sha256": "54fe5baa8b1012d43ff7b2b6cf83804514eb8cb5d409f97b3ef65015665d85cd"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj/prepared.json",
+          "sha256": "160e2ad1dd0a9070a5bfd2fa00d56b77c021621cd8eef0f5d4696e9cbe422ec9"
+        },
+        {
+          "path": "evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj/resolved_config.yaml",
+          "sha256": "46757d562986ff860a273cef6a72f5f18073d7b6fba1b8fec14fd903fa8583a9"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN/hardware.json",
+          "sha256": "a672460d71778b6c85ecd2fec0c2f96f2b2e72f6b01e9f277a9eca8a87dd54b1"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN/prepared.json",
+          "sha256": "15c1be0b297862d6720d907db146bd99849a7c035cedc453816241f6673c06b6"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN/resolved_config.yaml",
+          "sha256": "cbc07cc33d76b363bfbc7dd680075e22d82d5445057f08445aae500ffea393e8"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6/hardware.json",
+          "sha256": "4d10ee2cee4f486369d64e745043d52b18613d20c61a7a10c5a0fa65e431e02c"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6/prepared.json",
+          "sha256": "646637dfb8a6f16191e019a200ec3c9e66a6564298dc4810fad1cb08ea518737"
+        },
+        {
+          "path": "evidence/runs/dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6/resolved_config.yaml",
+          "sha256": "dfd2e09fe06ac8d093760e40051445bfd13bc504a3013d8356ee38e4f1a5a869"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2/hardware.json",
+          "sha256": "9071f32c0fd92545f1611af3088e08b86d1ffa478a8a4026a502c9e04900441e"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2/prepared.json",
+          "sha256": "e66475b45a83cb4c32b2fcfc4083f7bfa91152d5105f9a529b430f79d3eaa7d1"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2/resolved_config.yaml",
+          "sha256": "e28b89d601b4a2abcbe826a0aa489f30b3aa83d93aeb86f066b1b53c180ffba2"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc/hardware.json",
+          "sha256": "54fe5baa8b1012d43ff7b2b6cf83804514eb8cb5d409f97b3ef65015665d85cd"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc/prepared.json",
+          "sha256": "81c400c85a0db849be6c48665eb2aace45bf26e92825594cda56e467fd9fb3c4"
+        },
+        {
+          "path": "evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc/resolved_config.yaml",
+          "sha256": "d864c3dec99d8387da0894dea5ca18d0d0382ad08fb78004f9443bc3fed80441"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV/prepared.json",
+          "sha256": "5eeb3f7ea8e0615df43cb1808c86e64530986be40c4697bad50ca1cd15a2b9e6"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV/resolved_config.yaml",
+          "sha256": "258d4591cbc87b4bf992edf8ab3948ca95b07b00393f5c2a50c4d96a158ac8c4"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z/hardware.json",
+          "sha256": "bdbe65c637acc4c509b1377aba2e6116cda3af755709231c7a2be28915fc1ef5"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z/prepared.json",
+          "sha256": "34825392af9770946fd3bba3b43b83dec9fc55634c83e2267a60bab0f9808d80"
+        },
+        {
+          "path": "evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z/resolved_config.yaml",
+          "sha256": "e491d68598540319d3599aeaaa2ff0aaddfd9e6af447d039581306241896313c"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed42/config_evidence.json",
+          "sha256": "d8b9b0d07da5529148ed4274c739f4355ed967323a78052f6f9724751f6be765"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed42/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed42/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed42/prepared.json",
+          "sha256": "b279c3c13c18cead047bb73660743cc0cd16e85c1899d610e3e4aa1cf5848f83"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed42/resolved_config.yaml",
+          "sha256": "43768b9f99a0083c9555cd571ad8aad568ffbd201facc5d041e8528bd6fba958"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed43/config_evidence.json",
+          "sha256": "2eb212bfa3b4bc9133f9a1a433006423b5523073488644992d696783ce9ea1e6"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed43/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed43/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed43/prepared.json",
+          "sha256": "103769d8b8390e4e5ac05f955400a9d71295f269aae710306fa03174a0a7b08a"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed43/resolved_config.yaml",
+          "sha256": "cefb3ce25ef4045986e126117ef59fee1150ae27f96342772101c1c5a87c8c8c"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed44/config_evidence.json",
+          "sha256": "22eb3144598fe82b19f4f7ebe48aa0a6b25e870907d5bc8d025217aecafe2a9a"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed44/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed44/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed44/prepared.json",
+          "sha256": "1f64ea8a9340bd0fd0d227f826c322ecf1e45dfb02323e046b1c4eea7f2f39af"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed44/resolved_config.yaml",
+          "sha256": "c715ddfdd55a9b07cbf4bc610b021347b6880eba803c295645aadb4d220205d2"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed45/config_evidence.json",
+          "sha256": "e9fd4882802d2ec5751e4a6d39297d98bdf12d76aaa1a44877b9023c45e14dae"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed45/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed45/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed45/prepared.json",
+          "sha256": "6828d9517de81276d3b778108d6c5550197fc1053128ebbdab59c2670a5b669d"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed45/resolved_config.yaml",
+          "sha256": "5931dea349ce11a6d3c313972944502e242c309293b391b006e24b6267a827fe"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed46/config_evidence.json",
+          "sha256": "05d78c011ce01bc6594350f1e88602c8e320d9e133fe10eaa2689eff4740e1b8"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed46/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed46/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed46/prepared.json",
+          "sha256": "cf49776eb6e2804ff5bdb96ef4f5a390d16eb0fcc68daa9187f91173c2783549"
+        },
+        {
+          "path": "evidence/runs/queue-theta0-seed46/resolved_config.yaml",
+          "sha256": "cb1aaddf35a9a37cd3a46703e857efa81ef764491f7eedffbe5cb21d2632743e"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed42/config_evidence.json",
+          "sha256": "0b3ba54ac976f630b1dc36484c748215bd29ac69d391b7607fa3626bccb9f8b8"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed42/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed42/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed42/prepared.json",
+          "sha256": "0e754d3d824eeea6f62c7f6655bc04fe19556f4e21f5f4c15f2f9d19c887df30"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed42/resolved_config.yaml",
+          "sha256": "4f594ee727f15e2441c682061c60b9c29c636b4a0cec81e795ce20e71a2cfb2c"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed43/config_evidence.json",
+          "sha256": "ac6d78c4d3313784c99bcc2fd320f6c448e3502ff61399e510dbef39b99e0036"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed43/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed43/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed43/prepared.json",
+          "sha256": "3dc0ebb67101f7f4090fcc486e810c1edd145dbeb558b21c3e848f3dc402273d"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed43/resolved_config.yaml",
+          "sha256": "fa54a9b4c9aadcb8113781ec24294514b9034ae24e8af74df578b0c6873eac17"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed44/config_evidence.json",
+          "sha256": "5a1c09f22d19df6a7f48094160967bce76891a26dffcce4bb833be6806c936b9"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed44/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed44/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed44/prepared.json",
+          "sha256": "5628c97214097c88847c2080dcc7a969cdffdd655a750c8a08a4e9fa9b596d0e"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed44/resolved_config.yaml",
+          "sha256": "aae241d7af1f4268494e697cc7d998390933108597fbd3256b80c5448737cd76"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed45/config_evidence.json",
+          "sha256": "9c4a484f27f4d61a636915b6a2193e70e3a79d9e3b87ba7628bc629efdd32718"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed45/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed45/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed45/prepared.json",
+          "sha256": "b513cc5c560ce2431d4878205cc07d56de223a0c4ba2e2c50ab19815990f56b9"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed45/resolved_config.yaml",
+          "sha256": "4ea79d1766037a7be205e974ae7621f135ea70ea53547561641ea0895329e383"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed46/config_evidence.json",
+          "sha256": "77a98a6d624721f8055af1c6b82c2995babbceb5e4cbb740c4eb90fecfb31db3"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed46/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed46/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed46/prepared.json",
+          "sha256": "27cfe7ecb0feb9cca0b0b01a3ab36de751916483587c39b10b9a45c6bd4f2dc5"
+        },
+        {
+          "path": "evidence/runs/queue-theta200-seed46/resolved_config.yaml",
+          "sha256": "0b399738fdc43e38a3f2d7d8b44772e40edd1bcda23acdf1464d80d358429969"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed42/config_evidence.json",
+          "sha256": "c2f0cf30f180b49d9aa782f6cba2ae9c2c6a226bc57157b8ad54eb3b5dd86bb3"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed42/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed42/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed42/prepared.json",
+          "sha256": "3d53549219a51a0027427ff59a43389fb23c7317b92baed2f4048621ec8dc59f"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed42/resolved_config.yaml",
+          "sha256": "8cd2aac92834dbec3e2098bf991f6fc83adca87f59485c9842863a692356171b"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed43/config_evidence.json",
+          "sha256": "d739d2b220b950434c8903681fb977ab1c44302df94854370950467c54143948"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed43/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed43/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed43/prepared.json",
+          "sha256": "2ad52a57648e0880492d96fc326836dabf5fe055005b6aab12b5869bf6952def"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed43/resolved_config.yaml",
+          "sha256": "cd201ab30882e7a6fb7c9f6b1934ebcf86e8bcb18934a186fbea52e7f98594d1"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed44/config_evidence.json",
+          "sha256": "f7557804b95e0373ff4222c246fba2368e94a0e85e4f8e6ba109fc0e817c298f"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed44/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed44/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed44/prepared.json",
+          "sha256": "89c9e8687b125bcbd6a8ab0c940d08ad6d3cca439361e5867ff45601ad88ac82"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed44/resolved_config.yaml",
+          "sha256": "72d1754e521b963c5dac45866bcd133c6b3f34f4c405341bc2cd7c2e90949ef1"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed45/config_evidence.json",
+          "sha256": "80892263a02d0f9527161606b86e9f6a7aa0a73d4c586df71740e373c6bb2738"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed45/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed45/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed45/prepared.json",
+          "sha256": "238820e9b61d95ac8c9a3e941d357adb8e7f67b789e4b1239d92b250eec4ec2c"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed45/resolved_config.yaml",
+          "sha256": "39c654569154b3b976be137c4a82c34b36f6ca39c94bf82be72426861d549257"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed46/config_evidence.json",
+          "sha256": "68173901564181dbd45db2fb094140469ce227151525e0e4be911f5e1b373e63"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed46/hardware.json",
+          "sha256": "497b21bb129f1c016bb3205845496aa910f63b60f374c035d098ef17e7aeaab7"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed46/measurement_runtime.json",
+          "sha256": "c22c95c4ddff2c56030b3fd068595ea6f2489c68a1a2030b3cace55320b3c3a9"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed46/prepared.json",
+          "sha256": "84d1f526d0fc993f69c10f647785512631faaebe7ce6d760fac7eef5bbed9a08"
+        },
+        {
+          "path": "evidence/runs/queue-theta450-seed46/resolved_config.yaml",
+          "sha256": "83a594de047b4fbc2bef7ad34b81ddf66a429b8ca1e4a5eaa4a76157565eac9e"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl/hardware.json",
+          "sha256": "fd259fc45d70213e15bd8855eef07b8fc114bfaaa07db7bcb8524be382fd6e29"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl/prepared.json",
+          "sha256": "8bd0e89a954b05a7e4ed721e162d80adedaf734ebbe6f482c67e81b47c6e6d29"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl/resolved_config.yaml",
+          "sha256": "b80979c46a75e8f0b88afb9a40655b11017a17838db88e39b0dcb30c73b8247a"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu/hardware.json",
+          "sha256": "54fe5baa8b1012d43ff7b2b6cf83804514eb8cb5d409f97b3ef65015665d85cd"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu/measurement_runtime.json",
+          "sha256": "2fe46f544c0afe94bf54967617191b381f53a3eb25231987ddba06a4f378bf08"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu/prepared.json",
+          "sha256": "2186102ef4346946c6b99de58c25580ce48828c8f30c040a9ac3176cc800b0f2"
+        },
+        {
+          "path": "evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu/resolved_config.yaml",
+          "sha256": "06a4cd57eb2009d05992ac502d81875b5bf723392ace090152bb70a61aeff0ab"
+        },
+        {
+          "path": "records/panels.json",
+          "sha256": "bb6e446bd337e40de763f7c5f3e47dc1e7d27a59ab509586eefce7e7899a52d6"
+        },
+        {
+          "path": "records/runs.jsonl",
+          "sha256": "f380d23ea2ca5b72704919db1f0108aae2edc4d0b341603b5c3cd5e3c2847064"
+        }
+      ],
+      "locator": "run_id; effective YAML by config_source_id",
+      "mapping": "Parse named effective YAML fields, hardware and versions. Strip parent directories of model asset labels. Keep config hashes.",
+      "omitted_fields": "Remaining YAML, host paths, raw chat template and device metadata beyond GPU model/count.",
+      "units": "Native configured units, caps in tokens, GPU count in devices"
+    },
+    "data/ar_telemetry/queue-theta0-seed42/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed42/phases.jsonl",
+          "sha256": "727cde65b68e24ea38c5b0a38696c96e374399ca03cadb7441d0e462c949e63b"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed42/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed42/host_samples.jsonl",
+          "sha256": "2701bcd02dd7e2eb854a719f498d987f6d8d9cf5b1175f868349943b781d1e69"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed42/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed42/samples_by_phase.jsonl",
+          "sha256": "8009c227e0b318c9314d274fcf8bf47501330b077cb8fbc27cc8b730c89bff1c"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed43/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed43/phases.jsonl",
+          "sha256": "d739d0817be3bdbc91d43241407839f136ecb8372c4a9c91b0d6fe0b1ede93ab"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed43/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed43/host_samples.jsonl",
+          "sha256": "1f8dac7d6bf9bc92c1807e5460c6275490b3af14587af2bf05e4ca98caff8b9e"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed43/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed43/samples_by_phase.jsonl",
+          "sha256": "e66b05e311a82ebcf27fdb33b61c947b03ed8aaee18dc2ac46f3c693e5d27698"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed44/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed44/phases.jsonl",
+          "sha256": "bc33c8f9c577356c4ad1ef24b1bf7fa23ed02dcc72d704872d330e38b0899e69"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed44/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed44/host_samples.jsonl",
+          "sha256": "296f41fee8da50341d4885b2f17a504d2ca621dddf8a3771aee3cf7c4c0b83d6"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed44/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed44/samples_by_phase.jsonl",
+          "sha256": "0504a58b225c82ba137ea98178a2a307c372f4e88b530e0a3ae5d1f7a2e4a0f1"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed45/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed45/phases.jsonl",
+          "sha256": "92d1f7a294382168d0cca72b32f5422b31f9970ee274f52f56fd98786990f54c"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed45/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed45/host_samples.jsonl",
+          "sha256": "74dc7efb6d019d84019bd330e603d1e77d5d26e16ff5bc16d26f96273553f53f"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed45/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed45/samples_by_phase.jsonl",
+          "sha256": "082229116ccceaa90c2b0984d9cd3cd8c4027857732c4a8f1970e7c7c4844ef1"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed46/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed46/phases.jsonl",
+          "sha256": "e10b8aed0a5aa85c4763ae68c16c54123b6afce2cf0431967ac673bab5507e0e"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed46/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed46/host_samples.jsonl",
+          "sha256": "62865449ea0310bff22f5d7af7f597a43d2e92641ff7baf5ff2177d44d858579"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta0-seed46/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta0-seed46/samples_by_phase.jsonl",
+          "sha256": "6f46b5ee6cc9039d36f6b5f1e17d95cc1783a6d2da3df148edc829f9b27a2aab"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed42/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed42/phases.jsonl",
+          "sha256": "4c30e231aaf66ced9ff23faeaf1e03a469a6dbd14b021a42f6f854afead73acc"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed42/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed42/host_samples.jsonl",
+          "sha256": "cae71e7af8c9a27514e8b703917684c536f78afbc2e995596f9132bb3467b184"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed42/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed42/samples_by_phase.jsonl",
+          "sha256": "3f0bc4352ded51ff91f932be5fdb7ee38a882c2af73e4e85e160048bfad29198"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed43/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed43/phases.jsonl",
+          "sha256": "7cfafc4e8a1250b910268c813596eb79e26a6f44cd840e3e1942514b43fd2ce2"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed43/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed43/host_samples.jsonl",
+          "sha256": "293a9b19884f0ee4a55f9a753cb73b09bcec32fdd3296207c77982ce6547fa69"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed43/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed43/samples_by_phase.jsonl",
+          "sha256": "37e4813ac879dd08c3d2f04ce74005fa4a6fc8b6e5cf9f15b7606eea32a7a421"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed44/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed44/phases.jsonl",
+          "sha256": "c49d467218383d64b0583b3ce4235c0a50ab5151e31cf71fc82deecf93666ec5"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed44/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed44/host_samples.jsonl",
+          "sha256": "25385760dba1d36fc9e98b24a804abcb6c524efece74d030fc2e68900f0ebd52"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed44/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed44/samples_by_phase.jsonl",
+          "sha256": "6b9cb9f624bd84b2fe9310bac3e5faa9134396d6167abfc7d392ad8113f48a7e"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed45/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed45/phases.jsonl",
+          "sha256": "7a907974b6a876cb304955104bd7a2a3109b8dc3af68c5f531c86393f55507bb"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed45/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed45/host_samples.jsonl",
+          "sha256": "d975df457b1dfdaba83fc5ac4b0443661c9c5acf6eeede643457e824aef3c5a8"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed45/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed45/samples_by_phase.jsonl",
+          "sha256": "b715144cf4a9ba3111bbcba45bb441f94d6a7e39042fe3718b70d6c280dcf604"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed46/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed46/phases.jsonl",
+          "sha256": "88089499555db9c35e5a5efe1624cc561ad6b77518841bbf9a5f1272358e0f98"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed46/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed46/host_samples.jsonl",
+          "sha256": "618a150e8a2c48ced55935fd7f6858557fd5b6b9a8445077c15d8072ebf7d2ec"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta200-seed46/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta200-seed46/samples_by_phase.jsonl",
+          "sha256": "8161ad258617674f8ed9f824753ec118c3a7eb3ca223af6a1799552b7bf25c1a"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed42/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed42/phases.jsonl",
+          "sha256": "ddc18d7f7995cc6470056df152dee4aadbc5200ae7097ee6ae032df793a588c1"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed42/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed42/host_samples.jsonl",
+          "sha256": "8aed48d04227e35a87bc3d3e086655441e2e6bd6245fd0b0d9b5d047fc2d88c2"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed42/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed42/samples_by_phase.jsonl",
+          "sha256": "9dd61512edec6ef6c2c3015f0c624a47d8f32fa1b70cf8c68aa5aafb7a675aec"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed43/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed43/phases.jsonl",
+          "sha256": "4814a0688ce181a566b8632da0f5fe7e693cd03b13ac200fed2a0194d61bd646"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed43/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed43/host_samples.jsonl",
+          "sha256": "5d969a2e5fd85d174422251d0039a4edae3380d8ad055d49a0689a50c605396d"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed43/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed43/samples_by_phase.jsonl",
+          "sha256": "1da00763c61c1cef8b04744824a2c86271634b6ff6cb56c37b1fc68e3a56e766"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed44/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed44/phases.jsonl",
+          "sha256": "9eb123f36e576c687652ed3c7747fd57614f0dedb185bffaf1fcc6d0a0c26076"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed44/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed44/host_samples.jsonl",
+          "sha256": "a25a133d1e2cd1f5b6a291d288b12ac07790d39e06b7c829f3175595858d2d0d"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed44/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed44/samples_by_phase.jsonl",
+          "sha256": "c17b7eb4bada8a2bd45c00c7069af8d9b1c32f02e8121aa1c8cdfbb24b6530c1"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed45/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed45/phases.jsonl",
+          "sha256": "ba9f80d63c6ef7e870479e756f0eade02a53daea0649d12f95282c8b2936946e"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed45/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed45/host_samples.jsonl",
+          "sha256": "9d6e7d16892116b2ecb3cb2b2e71356ebf8d1634abd906f0a13f8ed54ebb93b7"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed45/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed45/samples_by_phase.jsonl",
+          "sha256": "e30fabad9c9c202c056114c9c31d95ed6cf3e1658226ba30b275b006b87aa01c"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed46/phases.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed46/phases.jsonl",
+          "sha256": "cd4be6a77a052f2abc9b13419f3bdb5667faa865975479d1a2ee5bf30e46a445"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed46/host_samples.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed46/host_samples.jsonl",
+          "sha256": "8fd61f244e98ede0550b88ae7e06400c655fb9ccb0eacde9e0966b1b3cf59c57"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/ar_telemetry/queue-theta450-seed46/samples_by_phase.jsonl": {
+      "inputs": [
+        {
+          "path": "records/ar_telemetry/queue-theta450-seed46/samples_by_phase.jsonl",
+          "sha256": "3b77f6420ad44b6e6e36d88114bed9726f3f6ded4265506e198d3389f0ec781a"
+        }
+      ],
+      "locator": "source line order; sample_line is 1-based",
+      "mapping": "Retain phase/sample data and hash clock identity, retain GPU index.",
+      "omitted_fields": "Host boot and namespace identifiers, PID, attempt metadata, GPU UUID and UTC fields.",
+      "units": "Monotonic timestamps in ns; host/GPU sample units follow named fields."
+    },
+    "data/panels.json": {
+      "inputs": [
+        {
+          "path": "records/panel_overlaps.json",
+          "sha256": "5a5994e1a594c6f73f54ce98dd386ca9a35142492072a68b79399b0329a2511f"
+        },
+        {
+          "path": "records/panels.json",
+          "sha256": "bb6e446bd337e40de763f7c5f3e47dc1e7d27a59ab509586eefce7e7899a52d6"
+        }
+      ],
+      "locator": "panel_sha256 and (a,b)",
+      "mapping": "Retain panel labels, cardinalities and pre-existing overlap checks.",
+      "omitted_fields": "Raw panel prompts, IDs, members and hash lists.",
+      "units": "question counts"
+    },
+    "data/integration.json": {
+      "inputs": [
+        {
+          "path": "evidence/integration.json",
+          "sha256": "f54565d5ff5a2b0add1ded2a7ae9e6b30c60a92e9f26fae0a9a544f6209c7124"
+        }
+      ],
+      "locator": "baseline configuration and pinned source hashes",
+      "mapping": "Preserve the source context record for integration.",
+      "omitted_fields": "None.",
+      "units": "Native settings units"
+    },
+    "data/release.json": {
+      "inputs": [
+        {
+          "path": "records/f6_requests.jsonl",
+          "sha256": "c28929ec4f0c5db4a9d415827ba948e1b0971c3ac02ed8e2f59c99268498bd87"
+        },
+        {
+          "path": "records/responses.jsonl",
+          "sha256": "08309beb6597664e60a916c7a97fb9874f91dc34eb33cc149616f61276d6a20c"
+        },
+        {
+          "path": "records/runs.jsonl",
+          "sha256": "f380d23ea2ca5b72704919db1f0108aae2edc4d0b341603b5c3cd5e3c2847064"
+        },
+        {
+          "path": "records/steps.jsonl",
+          "sha256": "7a90a4a41ae38779088d1b63bd137e3e8f5e3786898673407687cb6c805eab13"
+        }
+      ],
+      "locator": "Logical record counts",
+      "mapping": "Summarize verified mandatory coverage and optional unavailable fields.",
+      "omitted_fields": "None.",
+      "units": "records"
+    }
+  },
+  "metadata": {
+    "data/provenance.json": "This mapping of sources and transforms",
+    "data/manifest.sha256": "SHA256 of all files in data/ except itself"
+  },
+  "linked_dspark": {
+    "provenance": "data/dspark/provenance.json",
+    "sha256": "03b6a7954e14a0d1089ff1313cb0224e2c25f972bddb48f54d8b796bf862bc9c",
+    "registration": "scripts/refresh_manifests.py derives combined coverage and updates the manifest"
+  }
+}

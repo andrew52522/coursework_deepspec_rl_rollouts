@@ -1,0 +1,19 @@
+% Source: T05_findings_and_limits.csv, D05_findings.csv
+\begin{table}[H]
+\caption{Наблюдения и границы выводов}
+\label{tab:findings}
+\centering
+\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.19\linewidth}YY@{}}
+\toprule
+Вопрос & Результат & Ограничение \\
+\midrule
+Методы и новый AR & Меньшие наблюдаемые времена всех четырёх нейронных методов. & Один method-run на условие. Различаются окружение и runner. \\
+Acceptance & Pooled acceptance близок между крайними checkpoint в исходной матрице. & Условия порождают разные ответы. Механизм не установлен. \\
+Историческое обучение & Reward вырос, grad norm снизился, native KL менялся немонотонно. & Native KL зависит от rollout. Норма включает все компоненты objective. \\
+Повторный AR & Средний TPS: 585,77 / 600,14 / 605,33. & Новый стенд. Эквивалентность скоростей не проверена. \\
+Вариативность времени & В примере разрыв двух последних завершений составил 34,21 с. & Выбранный пример и зависимые шаги. \\
+Диагностический DSpark & Mixed fraction снизилась с 51,875 до 20,625\,\%. Fixed-probe KL менялся в обе стороны. & Один seed на старт. Охват токенов характеризует reward-сигнал. \\
+\bottomrule
+\end{tabularx}
+\end{table}

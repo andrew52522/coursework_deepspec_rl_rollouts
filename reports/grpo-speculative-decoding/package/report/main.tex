@@ -1,0 +1,55 @@
+% XeLaTeX + BibTeX. See README.md for the local commands.
+\documentclass[10pt,letterpaper]{article}
+\usepackage{technical-report}
+\graphicspath{{../figures/}{assets/}}
+
+\title{\textbf{Спекулятивная генерация в цикле GRPO}}
+\author{Andrew Kuksa}
+\date{28 ноября 2026 г. \quad Версия 1.0}
+
+\begin{document}
+\maketitle
+
+\section*{Введение}
+\input{sections/introduction}
+
+\section{Стенд, интеграция и измерительный протокол}
+\label{sec:protocol}
+\input{sections/protocol}
+
+\section{GRPO200 и старое сравнение}
+\label{sec:grpo200}
+\input{sections/grpo200}
+
+\section{GRPO450 и сравнение шести методов}
+\label{sec:grpo450}
+\input{sections/grpo450}
+\FloatBarrier
+
+\section{Повторная проверка AR}
+\label{sec:ar}
+\input{sections/ar}
+\FloatBarrier
+
+\section{Диагностические DSpark-продолжения}
+\label{sec:dspark}
+\input{sections/dspark}
+\FloatBarrier
+
+\section{Обсуждение, ограничения и дальнейшая работа}
+\label{sec:discussion}
+\input{sections/discussion}
+
+\section{Вычислительный бюджет}
+\label{sec:budget}
+\input{sections/budget}
+
+\section{Приложения и воспроизводимость}
+\label{sec:appendices}
+\input{sections/appendices}
+\FloatBarrier
+
+\bibliographystyle{unsrt}
+\bibliography{references}
+
+\end{document}

@@ -1,0 +1,20 @@
+% Source: D03_ess_measurements.csv
+\begin{table}[H]
+\caption{Три семейства ESS}
+\label{tab:ess}
+\centering
+\small
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Семейство & Момент измерения & \(N\) & Измерений & Мин. raw \(ESS/N\) \\
+\midrule
+old/rollout token & После пересчёта old за rollout & \num{13921}–\num{19429} & 100 & \num{0.998561} \\
+old/rollout sequence & После пересчёта old за rollout & \num{64} & 100 & \num{0.392387} \\
+current/old token & Loss forward до optimizer attempt & \num{2282}–\num{8325} & 400 & \num{0.996788} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}
+Единица наблюдения соответствует уровню token или sequence. Число измерений указано без повторного счёта bounded-представления.
+\end{minipage}
+\end{table}

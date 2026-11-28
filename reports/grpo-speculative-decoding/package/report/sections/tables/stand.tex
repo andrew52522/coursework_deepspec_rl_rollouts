@@ -1,0 +1,23 @@
+% Source: T01_settings_by_run.csv, D00_run_passport.csv, data/panels.json
+\begin{table}[H]
+\caption{Паспорт принятого стенда}
+\label{tab:stand}
+\centering
+\small
+\begin{tabularx}{\linewidth}{@{}lYY@{}}
+\toprule
+Серия & Runner и отличия & Панель и обновления \\
+\midrule
+GRPO200 & V2 & 3200 train-вопросов, 200 шагов \\
+Старое сравнение & V2 & 160 train-вопросов вне GRPO200, 10 запусков \\
+GRPO450 & V2 & 7200 train-вопросов, 450 шагов \\
+Центральное сравнение & n-gram V1, остальные V2 & test160, 18 исходных запусков \\
+Повторный AR & V2, новый стенд & test160, 15 запусков, свежий optimizer и scheduler \\
+DSpark diagnostics & V2, диагностические overlays & test160, 10 запусков, свежий optimizer и scheduler \\
+\bottomrule
+\end{tabularx}
+\par\smallskip
+\begin{minipage}{\linewidth}
+Общее: Qwen3-4B, 2× RTX 4090, BF16, FSDP2, rollout TP=2 и DP=1, батч 16×4, лимит 3000. Actor и optimizer без offload, reference с offload.
+\end{minipage}
+\end{table}

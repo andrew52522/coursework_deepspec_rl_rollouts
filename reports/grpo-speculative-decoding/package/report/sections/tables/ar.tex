@@ -1,0 +1,20 @@
+% Source: T04_ar_repeat_summary.csv
+\begin{table}[H]
+\caption{Повторный AR по стартовым checkpoint}
+\label{tab:ar}
+\centering
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Старт & Повторы & Токены & \shortstack{Gen., с/шаг\\mean $\pm$ SD} & \shortstack{Шаг, с\\mean $\pm$ SD} & \shortstack{TPS\\mean $\pm$ SD} & \shortstack{Pooled\\TPS} \\
+\midrule
+\(\theta_{0}\) & \num{5} & \num{829556} & \num{28.40} \(\pm\) \num{1.73} & \num{40.92} \(\pm\) \num{1.85} & \num{585.77} \(\pm\) \num{32.07} & \num{584.22} \\
+\(\theta_{200}^{\mathrm{new}}\) & \num{5} & \num{817734} & \num{27.27} \(\pm\) \num{0.78} & \num{39.70} \(\pm\) \num{0.82} & \num{600.14} \(\pm\) \num{16.59} & \num{599.76} \\
+\(\theta_{450}\) & \num{5} & \num{835002} & \num{27.63} \(\pm\) \num{1.26} & \num{40.07} \(\pm\) \num{1.30} & \num{605.33} \(\pm\) \num{24.36} & \num{604.46} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}
+SD выборочное, по пяти запускам. Токены суммированы по пяти запускам.
+\end{minipage}
+\end{table}

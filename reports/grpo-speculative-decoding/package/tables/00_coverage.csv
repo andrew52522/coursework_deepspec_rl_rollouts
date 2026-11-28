@@ -1,0 +1,6 @@
+family,runs,steps,answers
+ar_repeats,15,150,9600
+comparison_new,18,180,11520
+comparison_old,10,100,6400
+training_grpo200,1,200,12800
+training_grpo450,1,450,28800

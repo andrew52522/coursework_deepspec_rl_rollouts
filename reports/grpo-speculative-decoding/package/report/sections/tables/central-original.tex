@@ -1,0 +1,35 @@
+% Source: T03_central_original_runs_and_new_AR_normalization.csv
+\begin{table}[H]
+\caption{Исходные запуски центрального сравнения}
+\label{tab:central-original}
+\centering
+\small
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Метод & Старт & Токены & Gen., с/шаг & Шаг, с & TPS & Reward, \% \\
+\midrule
+AR & \(\theta_{0}\) & \num{163266} & \num{43.659} & \num{57.461} & \num{373.961} & \num{54.844} \\
+DSpark & \(\theta_{0}\) & \num{165241} & \num{12.064} & \num{26.046} & \num{1369.692} & \num{52.500} \\
+DeepSpec DFlash & \(\theta_{0}\) & \num{167933} & \num{13.059} & \num{26.900} & \num{1285.908} & \num{55.000} \\
+ZLab DFlash & \(\theta_{0}\) & \num{163754} & \num{13.456} & \num{26.922} & \num{1216.923} & \num{54.844} \\
+EAGLE-3 & \(\theta_{0}\) & \num{164822} & \num{16.050} & \num{29.723} & \num{1026.937} & \num{53.594} \\
+n-gram & \(\theta_{0}\) & \num{166102} & \num{33.892} & \num{47.620} & \num{490.099} & \num{53.594} \\
+AR & \(\theta_{200}^{\mathrm{new}}\) & \num{164178} & \num{46.267} & \num{60.034} & \num{354.850} & \num{85.938} \\
+DSpark & \(\theta_{200}^{\mathrm{new}}\) & \num{164548} & \num{13.298} & \num{26.946} & \num{1237.351} & \num{83.750} \\
+DeepSpec DFlash & \(\theta_{200}^{\mathrm{new}}\) & \num{166187} & \num{12.495} & \num{26.108} & \num{1330.055} & \num{86.719} \\
+ZLab DFlash & \(\theta_{200}^{\mathrm{new}}\) & \num{165195} & \num{13.860} & \num{27.469} & \num{1191.867} & \num{85.781} \\
+EAGLE-3 & \(\theta_{200}^{\mathrm{new}}\) & \num{162147} & \num{14.678} & \num{28.232} & \num{1104.700} & \num{84.219} \\
+n-gram & \(\theta_{200}^{\mathrm{new}}\) & \num{162585} & \num{33.501} & \num{47.130} & \num{485.320} & \num{85.938} \\
+AR & \(\theta_{450}\) & \num{165589} & \num{46.467} & \num{60.186} & \num{356.361} & \num{87.813} \\
+DSpark & \(\theta_{450}\) & \num{166545} & \num{12.298} & \num{26.012} & \num{1354.275} & \num{87.656} \\
+DeepSpec DFlash & \(\theta_{450}\) & \num{167752} & \num{13.901} & \num{27.836} & \num{1206.790} & \num{87.188} \\
+ZLab DFlash & \(\theta_{450}\) & \num{166443} & \num{14.057} & \num{27.617} & \num{1184.046} & \num{87.500} \\
+EAGLE-3 & \(\theta_{450}\) & \num{167446} & \num{16.075} & \num{29.696} & \num{1041.655} & \num{87.656} \\
+n-gram & \(\theta_{450}\) & \num{165353} & \num{36.104} & \num{49.798} & \num{457.991} & \num{87.656} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}
+Каждая строка соответствует десяти шагам и 640 ответам одного исходного запуска.
+\end{minipage}
+\end{table}

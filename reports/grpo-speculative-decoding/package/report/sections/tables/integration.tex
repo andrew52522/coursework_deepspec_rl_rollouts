@@ -1,0 +1,18 @@
+\begin{table}[H]
+\caption{Адаптация методов спекулятивной генерации для GRPO}
+\label{tab:integration}
+\centering\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.12\linewidth}YYY@{}}
+\toprule
+Метод & Фактическая реализация & Адаптация в стенде & Источник \\
+\midrule
+DSpark & Плотные Markov logits, до семи токенов в блоке. & Draft TP=2. Восстановление весов и KV cache разведено по этапам. & \path{run_dspark_grpo_2x4090.sh}; \path{engine_workers.py} \\
+DeepSpec DFlash & Семь query-позиций при \(K=7\). & Конфигурация checkpoint включает \texttt{sample\_from\_anchor}; подключён \texttt{speculator.py} v2. & \path{dflash_deepspec_v2/adapter.patch}; \path{run_deepspec_grpo_pilot10_Nstjvp.sh} \\
+ZLab DFlash & Штатный layout DFlash с \(1+K\) query-позициями. & Checkpoint подключён по штатному маршруту загрузки DFlash. & \path{run_zlab_grpo_pilot10_Nstjvp.sh} \\
+EAGLE-3 & Индексы слоёв в метаданных: 2, 10, 18, 26, 34. & Адаптация конфигурации checkpoint. Использован штатный runtime EAGLE-3. & \path{eagle3_deepspec_v1/manifest.json} \\
+n-gram & Кандидаты из повторяющихся последовательностей. & Sleep level 1 и per-request counters в режиме summary. & \path{run_ar_ngram_grpo_2x4090.sh} \\
+\bottomrule
+\end{tabularx}
+\par\smallskip\raggedright
+Источники общего интерфейса: \path{verl-6093e007-dflash-online.patch}, \path{vllm_async_server.py}.
+\end{table}

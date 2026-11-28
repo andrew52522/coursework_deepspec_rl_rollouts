@@ -1,0 +1,786 @@
+run_id,kind,step,wall_s,verified,source_id,boundary
+01_ar_theta0_20261119_233910_NhqNI9,initialization,,100.126903252,True,evidence/runs/01_ar_theta0_20261119_233910_NhqNI9/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+01_ar_theta0_20261119_233910_NhqNI9,command,,745.0913137959997,True,evidence/runs/01_ar_theta0_20261119_233910_NhqNI9/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+01_ar_theta0_20261119_233910_NhqNI9,fit_series,,575.753369657,True,evidence/runs/01_ar_theta0_20261119_233910_NhqNI9/series.json,Instrumented series start/end
+02_ar_theta200_20261119_235136_kJqmPW,initialization,,110.790129911,True,evidence/runs/02_ar_theta200_20261119_235136_kJqmPW/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+02_ar_theta200_20261119_235136_kJqmPW,command,,775.3051224140008,True,evidence/runs/02_ar_theta200_20261119_235136_kJqmPW/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+02_ar_theta200_20261119_235136_kJqmPW,fit_series,,601.52181996,True,evidence/runs/02_ar_theta200_20261119_235136_kJqmPW/series.json,Instrumented series start/end
+03_ar_theta450_20261120_000431_9GsM1P,initialization,,114.302716605,True,evidence/runs/03_ar_theta450_20261120_000431_9GsM1P/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+03_ar_theta450_20261120_000431_9GsM1P,command,,781.5756768299998,True,evidence/runs/03_ar_theta450_20261120_000431_9GsM1P/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+03_ar_theta450_20261120_000431_9GsM1P,fit_series,,603.022796725,True,evidence/runs/03_ar_theta450_20261120_000431_9GsM1P/series.json,Instrumented series start/end
+04_dspark_theta200_20261120_001734_tGYiRS,initialization,,113.853621963,True,evidence/runs/04_dspark_theta200_20261120_001734_tGYiRS/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+04_dspark_theta200_20261120_001734_tGYiRS,command,,447.0871809700002,True,evidence/runs/04_dspark_theta200_20261120_001734_tGYiRS/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+04_dspark_theta200_20261120_001734_tGYiRS,fit_series,,270.786477921,True,evidence/runs/04_dspark_theta200_20261120_001734_tGYiRS/series.json,Instrumented series start/end
+05_dspark_theta450_20261120_002501_StLNTq,initialization,,98.94266323,True,evidence/runs/05_dspark_theta450_20261120_002501_StLNTq/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+05_dspark_theta450_20261120_002501_StLNTq,command,,422.6062361309996,True,evidence/runs/05_dspark_theta450_20261120_002501_StLNTq/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+05_dspark_theta450_20261120_002501_StLNTq,fit_series,,261.425224665,True,evidence/runs/05_dspark_theta450_20261120_002501_StLNTq/series.json,Instrumented series start/end
+06_dspark_theta0_20261120_003204_26oVIz,initialization,,101.818575264,True,evidence/runs/06_dspark_theta0_20261120_003204_26oVIz/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+06_dspark_theta0_20261120_003204_26oVIz,command,,426.9950857210006,True,evidence/runs/06_dspark_theta0_20261120_003204_26oVIz/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+06_dspark_theta0_20261120_003204_26oVIz,fit_series,,261.90668989,True,evidence/runs/06_dspark_theta0_20261120_003204_26oVIz/series.json,Instrumented series start/end
+07_deepspec_theta450_20261120_003912_xlpgXr,initialization,,113.751995681,True,evidence/runs/07_deepspec_theta450_20261120_003912_xlpgXr/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+07_deepspec_theta450_20261120_003912_xlpgXr,command,,454.03654636899955,True,evidence/runs/07_deepspec_theta450_20261120_003912_xlpgXr/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+07_deepspec_theta450_20261120_003912_xlpgXr,fit_series,,279.732241745,True,evidence/runs/07_deepspec_theta450_20261120_003912_xlpgXr/series.json,Instrumented series start/end
+08_deepspec_theta0_20261120_004646_byKNuD,initialization,,103.91282931,True,evidence/runs/08_deepspec_theta0_20261120_004646_byKNuD/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+08_deepspec_theta0_20261120_004646_byKNuD,command,,436.9314873299991,True,evidence/runs/08_deepspec_theta0_20261120_004646_byKNuD/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+08_deepspec_theta0_20261120_004646_byKNuD,fit_series,,270.277618408,True,evidence/runs/08_deepspec_theta0_20261120_004646_byKNuD/series.json,Instrumented series start/end
+09_deepspec_theta200_20261120_005404_WsGKF8,initialization,,99.156167383,True,evidence/runs/09_deepspec_theta200_20261120_005404_WsGKF8/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+09_deepspec_theta200_20261120_005404_WsGKF8,command,,423.6531569540002,True,evidence/runs/09_deepspec_theta200_20261120_005404_WsGKF8/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+09_deepspec_theta200_20261120_005404_WsGKF8,fit_series,,262.37009071,True,evidence/runs/09_deepspec_theta200_20261120_005404_WsGKF8/series.json,Instrumented series start/end
+10_zlab_theta0_20261120_010108_yfbHQa,initialization,,114.817284524,True,evidence/runs/10_zlab_theta0_20261120_010108_yfbHQa/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+10_zlab_theta0_20261120_010108_yfbHQa,command,,452.4627295219998,True,evidence/runs/10_zlab_theta0_20261120_010108_yfbHQa/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+10_zlab_theta0_20261120_010108_yfbHQa,fit_series,,270.49354345,True,evidence/runs/10_zlab_theta0_20261120_010108_yfbHQa/series.json,Instrumented series start/end
+11_zlab_theta200_20261120_010841_LiYSZP,initialization,,100.236702101,True,evidence/runs/11_zlab_theta200_20261120_010841_LiYSZP/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+11_zlab_theta200_20261120_010841_LiYSZP,command,,442.1631966310015,True,evidence/runs/11_zlab_theta200_20261120_010841_LiYSZP/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+11_zlab_theta200_20261120_010841_LiYSZP,fit_series,,276.007184684,True,evidence/runs/11_zlab_theta200_20261120_010841_LiYSZP/series.json,Instrumented series start/end
+12_zlab_theta450_20261120_011604_XvLcab,initialization,,99.600568138,True,evidence/runs/12_zlab_theta450_20261120_011604_XvLcab/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+12_zlab_theta450_20261120_011604_XvLcab,command,,445.9532076209998,True,evidence/runs/12_zlab_theta450_20261120_011604_XvLcab/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+12_zlab_theta450_20261120_011604_XvLcab,fit_series,,277.442230097,True,evidence/runs/12_zlab_theta450_20261120_011604_XvLcab/series.json,Instrumented series start/end
+13_eagle3_theta200_20261120_012330_EFX3PK,initialization,,106.805937792,True,evidence/runs/13_eagle3_theta200_20261120_012330_EFX3PK/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+13_eagle3_theta200_20261120_012330_EFX3PK,command,,456.8689071379995,True,evidence/runs/13_eagle3_theta200_20261120_012330_EFX3PK/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+13_eagle3_theta200_20261120_012330_EFX3PK,fit_series,,283.583666079,True,evidence/runs/13_eagle3_theta200_20261120_012330_EFX3PK/series.json,Instrumented series start/end
+14_eagle3_theta450_20261120_013107_EB6hVx,initialization,,100.796514771,True,evidence/runs/14_eagle3_theta450_20261120_013107_EB6hVx/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+14_eagle3_theta450_20261120_013107_EB6hVx,command,,469.183432363001,True,evidence/runs/14_eagle3_theta450_20261120_013107_EB6hVx/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+14_eagle3_theta450_20261120_013107_EB6hVx,fit_series,,298.262827985,True,evidence/runs/14_eagle3_theta450_20261120_013107_EB6hVx/series.json,Instrumented series start/end
+15_eagle3_theta0_20261120_013857_m2uchb,initialization,,99.548692004,True,evidence/runs/15_eagle3_theta0_20261120_013857_m2uchb/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+15_eagle3_theta0_20261120_013857_m2uchb,command,,469.90243687099974,True,evidence/runs/15_eagle3_theta0_20261120_013857_m2uchb/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+15_eagle3_theta0_20261120_013857_m2uchb,fit_series,,298.62928713,True,evidence/runs/15_eagle3_theta0_20261120_013857_m2uchb/series.json,Instrumented series start/end
+16_ngram_theta450_20261120_014648_vaYyvQ,initialization,,97.090217448,True,evidence/runs/16_ngram_theta450_20261120_014648_vaYyvQ/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+16_ngram_theta450_20261120_014648_vaYyvQ,command,,670.5552727979994,True,evidence/runs/16_ngram_theta450_20261120_014648_vaYyvQ/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+16_ngram_theta450_20261120_014648_vaYyvQ,fit_series,,499.33318614,True,evidence/runs/16_ngram_theta450_20261120_014648_vaYyvQ/series.json,Instrumented series start/end
+17_ngram_theta0_20261120_015759_V08zOE,initialization,,99.104546985,True,evidence/runs/17_ngram_theta0_20261120_015759_V08zOE/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+17_ngram_theta0_20261120_015759_V08zOE,command,,652.0748678920008,True,evidence/runs/17_ngram_theta0_20261120_015759_V08zOE/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+17_ngram_theta0_20261120_015759_V08zOE,fit_series,,477.535334911,True,evidence/runs/17_ngram_theta0_20261120_015759_V08zOE/series.json,Instrumented series start/end
+18_ngram_theta200_20261120_020851_ggmjjm,initialization,,97.978832538,True,evidence/runs/18_ngram_theta200_20261120_020851_ggmjjm/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+18_ngram_theta200_20261120_020851_ggmjjm,command,,641.3212869359995,True,evidence/runs/18_ngram_theta200_20261120_020851_ggmjjm/block_command_wall.json,Launcher including initialization/training/teardown; excludes queue validation
+18_ngram_theta200_20261120_020851_ggmjjm,fit_series,,472.653071997,True,evidence/runs/18_ngram_theta200_20261120_020851_ggmjjm/series.json,Instrumented series start/end
+ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y,initialization,,197.491295445,True,evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y,command,,688.276850247,True,evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y/block_command_wall.json,"Launcher including preparation, initialization and teardown; excludes this runner's postvalidation"
+ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y,fit_series,,427.520418241,True,evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_101628_gTKe1y/series.json,Instrumented series start/end
+dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc,initialization,,92.744596826,True,evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc,command,,354.25806630700004,True,evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc/block_command_wall.json,"Launcher including preparation, initialization and teardown; excludes this runner's postvalidation"
+dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc,fit_series,,214.084291269,True,evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_102757_OLfnHc/series.json,Instrumented series start/end
+deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj,initialization,,96.955025352,True,evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj,command,,375.1847644280001,True,evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj/block_command_wall.json,"Launcher including preparation, initialization and teardown; excludes this runner's postvalidation"
+deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj,fit_series,,228.92339479,True,evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_103352_dnIQXj/series.json,Instrumented series start/end
+zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu,initialization,,90.242934985,True,evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu,command,,368.29888591899976,True,evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu/block_command_wall.json,"Launcher including preparation, initialization and teardown; excludes this runner's postvalidation"
+zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu,fit_series,,229.403233975,True,evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_104007_uAS0Gu/series.json,Instrumented series start/end
+eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z,initialization,,84.177044025,True,evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z,command,,358.1298384949996,True,evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z/block_command_wall.json,"Launcher including preparation, initialization and teardown; excludes this runner's postvalidation"
+eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z,fit_series,,223.747650461,True,evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_104616_6KTV7Z/series.json,Instrumented series start/end
+ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN,initialization,,133.26060464,True,evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN,command,,838.2514040450001,True,evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN/block_command_wall.json,"Launcher including preparation, initialization and teardown; excludes this runner's postvalidation"
+ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN,fit_series,,632.179994718,True,evidence/runs/ar_pilot10_v2_measure_v1_2x4090_20261119_005528_yf4PMN/series.json,Instrumented series start/end
+dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2,initialization,,120.521500875,True,evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2,command,,445.00978482900007,True,evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2/block_command_wall.json,"Launcher including preparation, initialization and teardown; excludes this runner's postvalidation"
+dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2,fit_series,,264.476208351,True,evidence/runs/dspark_pilot10_measure_v1_2x4090_20261119_010926_iQEiV2/series.json,Instrumented series start/end
+deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX,initialization,,115.781768555,True,evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX,command,,438.580441888,True,evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX/block_command_wall.json,"Launcher including preparation, initialization and teardown; excludes this runner's postvalidation"
+deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX,fit_series,,263.017293482,True,evidence/runs/deepspec_pilot10_measure_v1_2x4090_20261119_011652_nbHTVX/series.json,Instrumented series start/end
+zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl,initialization,,111.248559645,True,evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl,command,,455.38186043899987,True,evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl/block_command_wall.json,"Launcher including preparation, initialization and teardown; excludes this runner's postvalidation"
+zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl,fit_series,,285.567593353,True,evidence/runs/zlab_pilot10_measure_v1_2x4090_20261119_012411_dQ7rgl/series.json,Instrumented series start/end
+eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV,initialization,,111.873718325,True,evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV,command,,445.66245727399973,True,evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV/block_command_wall.json,"Launcher including preparation, initialization and teardown; excludes this runner's postvalidation"
+eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV,fit_series,,275.159511133,True,evidence/runs/eagle3_pilot10_measure_v1_2x4090_20261119_013147_ZkJhSV/series.json,Instrumented series start/end
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,initialization,,96.459929758,True,evidence/runs/dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,command,,4643.423249323,True,evidence/runs/dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN/command_wall.json,"inner launcher including initialization, exports/fsync and teardown"
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,fit_series,,4493.209376352,True,evidence/runs/dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN/series.json,Instrumented series start/end
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,initialization,,118.32841966,True,evidence/runs/dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,command,,10554.258451106,True,evidence/runs/dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6/command_wall.json,"inner launcher including initialization, exports/fsync and teardown"
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,fit_series,,10375.654696075,True,evidence/runs/dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6/series.json,Instrumented series start/end
+queue-theta0-seed42,initialization,,72.493555997,True,evidence/runs/queue-theta0-seed42/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta0-seed42,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta0-seed42,fit_series,,437.00739595,True,evidence/runs/queue-theta0-seed42/series.json,Instrumented series start/end
+queue-theta0-seed43,initialization,,70.931111887,True,evidence/runs/queue-theta0-seed43/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta0-seed43,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta0-seed43,fit_series,,413.691977984,True,evidence/runs/queue-theta0-seed43/series.json,Instrumented series start/end
+queue-theta0-seed44,initialization,,71.01922947,True,evidence/runs/queue-theta0-seed44/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta0-seed44,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta0-seed44,fit_series,,408.017006275,True,evidence/runs/queue-theta0-seed44/series.json,Instrumented series start/end
+queue-theta0-seed45,initialization,,73.425731989,True,evidence/runs/queue-theta0-seed45/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta0-seed45,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta0-seed45,fit_series,,385.342870804,True,evidence/runs/queue-theta0-seed45/series.json,Instrumented series start/end
+queue-theta0-seed46,initialization,,76.798917279,True,evidence/runs/queue-theta0-seed46/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta0-seed46,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta0-seed46,fit_series,,406.092123504,True,evidence/runs/queue-theta0-seed46/series.json,Instrumented series start/end
+queue-theta200-seed42,initialization,,76.625324123,True,evidence/runs/queue-theta200-seed42/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta200-seed42,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta200-seed42,fit_series,,406.652903513,True,evidence/runs/queue-theta200-seed42/series.json,Instrumented series start/end
+queue-theta200-seed43,initialization,,74.659451138,True,evidence/runs/queue-theta200-seed43/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta200-seed43,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta200-seed43,fit_series,,397.372495311,True,evidence/runs/queue-theta200-seed43/series.json,Instrumented series start/end
+queue-theta200-seed44,initialization,,73.593321962,True,evidence/runs/queue-theta200-seed44/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta200-seed44,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta200-seed44,fit_series,,404.852815842,True,evidence/runs/queue-theta200-seed44/series.json,Instrumented series start/end
+queue-theta200-seed45,initialization,,75.672620871,True,evidence/runs/queue-theta200-seed45/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta200-seed45,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta200-seed45,fit_series,,386.88945101,True,evidence/runs/queue-theta200-seed45/series.json,Instrumented series start/end
+queue-theta200-seed46,initialization,,75.75672826,True,evidence/runs/queue-theta200-seed46/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta200-seed46,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta200-seed46,fit_series,,393.238264613,True,evidence/runs/queue-theta200-seed46/series.json,Instrumented series start/end
+queue-theta450-seed42,initialization,,128.237542075,True,evidence/runs/queue-theta450-seed42/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta450-seed42,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta450-seed42,fit_series,,389.44241999,True,evidence/runs/queue-theta450-seed42/series.json,Instrumented series start/end
+queue-theta450-seed43,initialization,,74.451608006,True,evidence/runs/queue-theta450-seed43/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta450-seed43,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta450-seed43,fit_series,,389.066585975,True,evidence/runs/queue-theta450-seed43/series.json,Instrumented series start/end
+queue-theta450-seed44,initialization,,74.449216861,True,evidence/runs/queue-theta450-seed44/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta450-seed44,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta450-seed44,fit_series,,416.367893487,True,evidence/runs/queue-theta450-seed44/series.json,Instrumented series start/end
+queue-theta450-seed45,initialization,,77.190343001,True,evidence/runs/queue-theta450-seed45/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta450-seed45,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta450-seed45,fit_series,,399.252974859,True,evidence/runs/queue-theta450-seed45/series.json,Instrumented series start/end
+queue-theta450-seed46,initialization,,74.772474077,True,evidence/runs/queue-theta450-seed46/initialization.json,PPOTrainer.init: setup plus initial target sync; includes native vLLM warmup
+queue-theta450-seed46,command,,,False,records/runs.jsonl,No separate AR command-wall receipt
+queue-theta450-seed46,fit_series,,413.744188509,True,evidence/runs/queue-theta450-seed46/series.json,Instrumented series start/end
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,1,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,2,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,3,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,4,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,5,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,6,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,7,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,8,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,9,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,10,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,11,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,12,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,13,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,14,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,15,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,16,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,17,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,18,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,19,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,20,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,21,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,22,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,23,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,24,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,25,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,26,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,27,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,28,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,29,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,30,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,31,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,32,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,33,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,34,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,35,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,36,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,37,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,38,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,39,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,40,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,41,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,42,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,43,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,44,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,45,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,46,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,47,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,48,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,49,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,50,27.744622821999656,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,51,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,52,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,53,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,54,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,55,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,56,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,57,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,58,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,59,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,60,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,61,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,62,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,63,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,64,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,65,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,66,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,67,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,68,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,69,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,70,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,71,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,72,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,73,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,74,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,75,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,76,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,77,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,78,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,79,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,80,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,81,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,82,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,83,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,84,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,85,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,86,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,87,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,88,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,89,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,90,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,91,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,92,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,93,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,94,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,95,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,96,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,97,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,98,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,99,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,100,21.756669614998827,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,101,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,102,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,103,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,104,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,105,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,106,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,107,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,108,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,109,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,110,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,111,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,112,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,113,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,114,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,115,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,116,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,117,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,118,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,119,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,120,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,121,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,122,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,123,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,124,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,125,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,126,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,127,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,128,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,129,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,130,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,131,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,132,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,133,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,134,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,135,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,136,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,137,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,138,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,139,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,140,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,141,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,142,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,143,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,144,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,145,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,146,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,147,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,148,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,149,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,150,23.419557537999935,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,151,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,152,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,153,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,154,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,155,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,156,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,157,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,158,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,159,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,160,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,161,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,162,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,163,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,164,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,165,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,166,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,167,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,168,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,169,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,170,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,171,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,172,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,173,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,174,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,175,24.316030779998982,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,176,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,177,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,178,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,179,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,180,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,181,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,182,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,183,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,184,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,185,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,186,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,187,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,188,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,189,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,190,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,191,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,192,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,193,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,194,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,195,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,196,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,197,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,198,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,199,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo200_measure_v1_2x4090_20261118_152008_9f71LN,checkpoint_save,200,25.66576724799961,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,1,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,2,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,3,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,4,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,5,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,6,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,7,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,8,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,9,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,10,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,11,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,12,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,13,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,14,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,15,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,16,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,17,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,18,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,19,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,20,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,21,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,22,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,23,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,24,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,25,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,26,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,27,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,28,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,29,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,30,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,31,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,32,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,33,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,34,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,35,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,36,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,37,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,38,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,39,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,40,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,41,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,42,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,43,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,44,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,45,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,46,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,47,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,48,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,49,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,50,22.43720807600039,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,51,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,52,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,53,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,54,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,55,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,56,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,57,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,58,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,59,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,60,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,61,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,62,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,63,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,64,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,65,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,66,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,67,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,68,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,69,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,70,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,71,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,72,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,73,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,74,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,75,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,76,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,77,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,78,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,79,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,80,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,81,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,82,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,83,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,84,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,85,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,86,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,87,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,88,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,89,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,90,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,91,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,92,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,93,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,94,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,95,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,96,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,97,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,98,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,99,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,100,22.900028536999343,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,101,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,102,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,103,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,104,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,105,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,106,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,107,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,108,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,109,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,110,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,111,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,112,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,113,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,114,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,115,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,116,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,117,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,118,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,119,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,120,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,121,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,122,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,123,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,124,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,125,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,126,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,127,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,128,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,129,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,130,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,131,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,132,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,133,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,134,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,135,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,136,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,137,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,138,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,139,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,140,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,141,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,142,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,143,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,144,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,145,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,146,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,147,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,148,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,149,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,150,22.992132988000776,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,151,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,152,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,153,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,154,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,155,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,156,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,157,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,158,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,159,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,160,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,161,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,162,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,163,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,164,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,165,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,166,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,167,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,168,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,169,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,170,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,171,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,172,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,173,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,174,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,175,26.42333556899939,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,176,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,177,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,178,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,179,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,180,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,181,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,182,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,183,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,184,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,185,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,186,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,187,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,188,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,189,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,190,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,191,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,192,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,193,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,194,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,195,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,196,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,197,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,198,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,199,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,200,25.571296550000625,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,201,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,202,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,203,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,204,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,205,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,206,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,207,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,208,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,209,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,210,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,211,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,212,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,213,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,214,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,215,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,216,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,217,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,218,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,219,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,220,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,221,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,222,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,223,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,224,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,225,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,226,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,227,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,228,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,229,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,230,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,231,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,232,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,233,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,234,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,235,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,236,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,237,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,238,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,239,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,240,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,241,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,242,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,243,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,244,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,245,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,246,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,247,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,248,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,249,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,250,35.464267741001095,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,251,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,252,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,253,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,254,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,255,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,256,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,257,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,258,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,259,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,260,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,261,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,262,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,263,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,264,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,265,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,266,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,267,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,268,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,269,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,270,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,271,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,272,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,273,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,274,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,275,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,276,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,277,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,278,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,279,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,280,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,281,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,282,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,283,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,284,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,285,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,286,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,287,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,288,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,289,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,290,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,291,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,292,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,293,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,294,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,295,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,296,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,297,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,298,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,299,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,300,32.34052385200084,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,301,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,302,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,303,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,304,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,305,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,306,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,307,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,308,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,309,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,310,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,311,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,312,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,313,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,314,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,315,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,316,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,317,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,318,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,319,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,320,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,321,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,322,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,323,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,324,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,325,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,326,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,327,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,328,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,329,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,330,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,331,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,332,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,333,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,334,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,335,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,336,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,337,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,338,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,339,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,340,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,341,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,342,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,343,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,344,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,345,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,346,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,347,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,348,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,349,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,350,42.99993885500044,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,351,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,352,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,353,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,354,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,355,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,356,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,357,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,358,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,359,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,360,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,361,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,362,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,363,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,364,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,365,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,366,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,367,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,368,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,369,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,370,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,371,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,372,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,373,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,374,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,375,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,376,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,377,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,378,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,379,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,380,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,381,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,382,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,383,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,384,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,385,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,386,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,387,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,388,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,389,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,390,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,391,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,392,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,393,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,394,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,395,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,396,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,397,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,398,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,399,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,400,27.24006193800051,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,401,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,402,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,403,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,404,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,405,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,406,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,407,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,408,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,409,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,410,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,411,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,412,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,413,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,414,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,415,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,416,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,417,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,418,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,419,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,420,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,421,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,422,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,423,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,424,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,425,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,426,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,427,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,428,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,429,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,430,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,431,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,432,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,433,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,434,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,435,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,436,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,437,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,438,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,439,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,440,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,441,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,442,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,443,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,444,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,445,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,446,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,447,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,448,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,449,0.0,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran
+dspark_grpo450_measure_v1_2x4090_20261119_132730_BBvKk6,checkpoint_save,450,23.20687023499886,True,records/steps.jsonl,Native historical step sub-timer; recorded zero when no save ran

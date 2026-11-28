@@ -1,0 +1,35 @@
+% Source: T03_main_comparison_with_repeated_AR.csv
+\begin{table}[H]
+\caption{Центральное сравнение с повторным AR}
+\label{tab:central}
+\centering
+\small
+\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Метод & Старт & Response-токены & TPS & \(S_{\mathrm{gen}}\) & \(S_{\mathrm{GRPO}}\) \\
+\midrule
+AR (5 повторов) & \(\theta_{0}\) & \num{165911.2} & \num{585.77} & -- & -- \\
+DSpark & \(\theta_{0}\) & \num{165241} & \num{1369.69} & \num{2.354} & \num{1.571} \\
+DeepSpec DFlash & \(\theta_{0}\) & \num{167933} & \num{1285.91} & \num{2.175} & \num{1.521} \\
+ZLab DFlash & \(\theta_{0}\) & \num{163754} & \num{1216.92} & \num{2.110} & \num{1.520} \\
+EAGLE-3 & \(\theta_{0}\) & \num{164822} & \num{1026.94} & \num{1.769} & \num{1.377} \\
+n-gram & \(\theta_{0}\) & \num{166102} & \num{490.10} & \num{0.838} & \num{0.859} \\
+AR (5 повторов) & \(\theta_{200}^{\mathrm{new}}\) & \num{163546.8} & \num{600.14} & -- & -- \\
+DSpark & \(\theta_{200}^{\mathrm{new}}\) & \num{164548} & \num{1237.35} & \num{2.051} & \num{1.473} \\
+DeepSpec DFlash & \(\theta_{200}^{\mathrm{new}}\) & \num{166187} & \num{1330.06} & \num{2.182} & \num{1.521} \\
+ZLab DFlash & \(\theta_{200}^{\mathrm{new}}\) & \num{165195} & \num{1191.87} & \num{1.967} & \num{1.445} \\
+EAGLE-3 & \(\theta_{200}^{\mathrm{new}}\) & \num{162147} & \num{1104.70} & \num{1.858} & \num{1.406} \\
+n-gram & \(\theta_{200}^{\mathrm{new}}\) & \num{162585} & \num{485.32} & \num{0.814} & \num{0.842} \\
+AR (5 повторов) & \(\theta_{450}\) & \num{167000.4} & \num{605.33} & -- & -- \\
+DSpark & \(\theta_{450}\) & \num{166545} & \num{1354.28} & \num{2.247} & \num{1.541} \\
+DeepSpec DFlash & \(\theta_{450}\) & \num{167752} & \num{1206.79} & \num{1.988} & \num{1.440} \\
+ZLab DFlash & \(\theta_{450}\) & \num{166443} & \num{1184.05} & \num{1.965} & \num{1.451} \\
+EAGLE-3 & \(\theta_{450}\) & \num{167446} & \num{1041.66} & \num{1.719} & \num{1.349} \\
+n-gram & \(\theta_{450}\) & \num{165353} & \num{457.99} & \num{0.765} & \num{0.805} \\
+\bottomrule
+\end{tabular}
+\par\smallskip
+\begin{minipage}{\linewidth}
+Для AR указаны средние по пяти запускам. Средние и выборочные SD времени и TPS приведены в таблице~\ref{tab:ar}. Остальные строки содержат фактические токены за 10 шагов и TPS одного запуска на условие.
+\end{minipage}
+\end{table}

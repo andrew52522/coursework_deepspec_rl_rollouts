@@ -1,0 +1,11 @@
+figure_id,question_or_title,png,stem,source
+F1,Историческое GRPO450: native KL/reward/grad_norm,../figures/F01_training450_native.png,F01_training450_native,data/steps.csv → 02_historical_windows.csv
+F2,Сравнение методов: generation и полные измеренные шаги,../figures/F02_methods_with_repeated_AR.png,F02_methods_with_repeated_AR,T03_main_comparison_with_repeated_AR.csv / T04_ar_repeat_summary.csv
+F3,Pooled acceptance центральной матрицы,../figures/F03_acceptance.png,F03_acceptance,03_acceptance_counters.csv
+F4,AR: generation и TPS пяти повторов,../figures/F04_ar_policy_boxplots.png,F04_ar_policy_boxplots,01_run_totals.csv / T04_ar_repeat_summary.csv
+F5,AR: generation по десяти батчам,../figures/F05_ar_batch_boxplots.png,F05_ar_batch_boxplots,data/steps.csv → A04_ar_tail_batches.csv
+F6,"Завершение запросов θ0/θ200new/θ450,seed42,step8",../figures/F06_request_completion_tail.png,F06_request_completion_tail,data/requests.csv → 04_completion_example.csv
+D1,Reward и состав групп,../figures/D01_reward_groups.png,D01_reward_groups,D01_reward_steps.csv / D01_reward_windows.csv
+D2,Fixed-probe KL state0 и Δ,../figures/D02_fixed_probe_kl.png,D02_fixed_probe_kl,D02_probe_states.csv / D02_probe_kl_nll_endpoints.csv
+D3,Три семейства ESS/N,../figures/D03_ess.png,D03_ess,D03_ess_measurements.csv
+D4,Pooled и пошаговый acceptance,../figures/D04_acceptance.png,D04_acceptance,D04_acceptance_checkpoints.csv / D04_acceptance_steps.csv

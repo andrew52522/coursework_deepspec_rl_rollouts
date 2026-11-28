@@ -1,0 +1,24 @@
+% Source: D02_probe_kl_nll_endpoints.csv
+\begin{table}[H]
+\caption{Конечные точки fixed-probe KL и token-weighted NLL}
+\label{tab:ds-nll}
+\centering\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$\theta$ & KL state 0 & KL state 10 & $\Delta$ KL & NLL state 0 & NLL state 10 \\
+\midrule
+0 & \num{0.000000} & \num{0.002606} & \num{+0.002606} & \num{2.1483} & \num{2.1621} \\
+50 & \num{0.010036} & \num{0.018082} & \num{+0.008046} & \num{2.2061} & \num{2.2174} \\
+100 & \num{0.023724} & \num{0.022748} & \num{-0.000977} & \num{2.2248} & \num{2.2107} \\
+150 & \num{0.055281} & \num{0.039393} & \num{-0.015888} & \num{2.2248} & \num{2.2305} \\
+200 & \num{0.059076} & \num{0.050590} & \num{-0.008486} & \num{2.2338} & \num{2.2273} \\
+250 & \num{0.079808} & \num{0.057521} & \num{-0.022288} & \num{2.2413} & \num{2.2439} \\
+300 & \num{0.095432} & \num{0.156720} & \num{+0.061288} & \num{2.2441} & \num{2.2560} \\
+350 & \num{0.103730} & \num{0.151997} & \num{+0.048267} & \num{2.2409} & \num{2.2441} \\
+400 & \num{0.102498} & \num{0.162099} & \num{+0.059601} & \num{2.2480} & \num{2.2575} \\
+450 & \num{0.097112} & \num{0.094129} & \num{-0.002983} & \num{2.2469} & \num{2.2649} \\
+\bottomrule
+\end{tabular}
+\par\smallskip\raggedright
+KL в nats, среднее по 128 позициям. NLL в nats/token, среднее по 3888 токенам.
+\end{table}

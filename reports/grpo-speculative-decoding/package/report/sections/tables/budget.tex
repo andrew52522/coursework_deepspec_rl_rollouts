@@ -1,0 +1,46 @@
+% Source: T06_budget_by_family.csv, T06_budget_by_run.csv, D06_diagnostic_budget_total.csv, DSpark runtime receipts
+\begin{table}[H]
+\caption{Измеренные интервалы и выделенные GPU-часы}
+\label{tab:budget}
+\centering\small
+\begin{tabular}{@{}llrrrl@{}}
+\toprule
+Серия & Интервал & GPU & Время, с & GPU-часы & Покрытие / вложенность \\
+\midrule
+GRPO200 & Command wall & 2 & \num{4643.42} & \num{2.5797} & 1/1 команд \\
+ & Initialization & 2 & \num{96.46} & \num{0.0536} & 1/1 запусков \\
+ & Измеренные шаги & 2 & \num{4468.74} & \num{2.4826} & 1/1 запусков \\
+ & Generation & 2 & \num{1995.12} & \num{1.1084} & Внутри шагов \\
+\addlinespace[1pt]
+Старое сравнение & Command wall & 2 & \num{4767.03} & \num{2.6484} & 10/10 команд \\
+ & Initialization & 2 & \num{1154.30} & \num{0.6413} & 10/10 запусков \\
+ & Измеренные шаги & 2 & \num{3033.41} & \num{1.6852} & 10/10 запусков \\
+ & Generation & 2 & \num{1702.93} & \num{0.9461} & Внутри шагов \\
+\addlinespace[1pt]
+GRPO450 & Command wall & 2 & \num{10554.26} & \num{5.8635} & 1/1 команд \\
+ & Initialization & 2 & \num{118.33} & \num{0.0657} & 1/1 запусков \\
+ & Измеренные шаги & 2 & \num{10315.00} & \num{5.7306} & 1/1 запусков \\
+ & Generation & 2 & \num{4688.14} & \num{2.6045} & Внутри шагов \\
+\addlinespace[1pt]
+Центральная матрица & Command wall & 2 & \num{9613.77} & \num{5.3410} & 18/18 команд \\
+ & Initialization & 2 & \num{1872.63} & \num{1.0404} & 18/18 запусков \\
+ & Измеренные шаги & 2 & \num{6517.37} & \num{3.6208} & 18/18 запусков \\
+ & Generation & 2 & \num{4051.80} & \num{2.2510} & Внутри шагов \\
+\addlinespace[1pt]
+Повторный AR & Command wall & 2 & --- & --- & 0/15 команд \\
+ & Initialization & 2 & \num{1170.08} & \num{0.6500} & 15/15 запусков \\
+ & Измеренные шаги & 2 & \num{6034.75} & \num{3.3526} & 15/15 запусков \\
+ & Generation & 2 & \num{4164.77} & \num{2.3138} & Внутри шагов \\
+\addlinespace[1pt]
+DSpark diagnostics & Training command & 2 & \num{5127.51} & \num{2.8486} & 10/10 команд \\
+ & Initialization & 2 & \num{1625.29} & \num{0.9029} & Внутри training command \\
+ & \quad Probe state 0 & 2 & \num{304.59} & \num{0.1692} & Внутри initialization \\
+ & Измеренные шаги & 2 & \num{3249.44} & \num{1.8052} & Внутри training command \\
+ & \quad Probes 1--10 & 2 & \num{1234.21} & \num{0.6857} & Внутри шагов \\
+ & Generation & 2 & \num{765.86} & \num{0.4255} & Внутри шагов \\
+ & Config-команда & 0 & \num{104.90} & --- & Отдельный таймер \\
+\bottomrule
+\end{tabular}
+\par\smallskip\raggedright
+GPU-часы характеризуют выделение GPU на интервал. Для исторических команд initialization и шаги показаны как части command wall. Для повторного AR command wall отсутствует. Config-команда выполнялась в контейнере без доступа к GPU. Длительность аренды за пределами таймеров неизвестна. Вложенные интервалы показаны для разбора состава времени.
+\end{table}

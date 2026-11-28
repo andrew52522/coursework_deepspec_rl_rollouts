@@ -1,0 +1,21 @@
+{
+  "python": "3.13.15 (main, Aug  5 2026, 12:25:43) [Clang 21.0.0 (clang-2100.1.1.101)]",
+  "implementation": "CPython",
+  "platform": "macOS-26.7-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "sysconfig_platform": "macosx-26.0-arm64",
+  "environment": "isolated cpu_env created with uv venv",
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "ipython": "9.18.1",
+    "nbformat": "5.10.4",
+    "nbclient": "0.10.2",
+    "ipykernel": "6.30.1",
+    "PyYAML": "6.0.3",
+    "jupyter-client": "8.10.0",
+    "pyzmq": "27.3.0"
+  },
+  "runtime_training_packages_required": false
+}

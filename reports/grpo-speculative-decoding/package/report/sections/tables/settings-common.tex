@@ -1,0 +1,19 @@
+% Source: T01_settings_by_run.csv
+\begin{table}[H]
+\caption{Общие настройки 45 запусков до диагностической серии}
+\label{tab:settings-common}
+\centering
+\small
+\begin{tabularx}{\linewidth}{@{}p{.25\linewidth}Y@{}}
+\toprule
+Блок & Значения \\
+\midrule
+Стенд и runtime & 2× RTX 4090, Python 3.12.3, PyTorch 2.13.0+cu130, vLLM 0.29.0 \\
+Длины, батч и sampling & Prompt 256, response 3000, 16×4, \(T=1\), \(\mathrm{top}_p=1\), \(\mathrm{top}_k=-1\). Shuffle выключен. \\
+Precision и распределение & Actor, rollout и configured reduction BF16. FSDP2 на двух GPU, rollout TP=2, DP=1. \\
+Offload & Actor parameters и optimizer выключены, reference включён. \\
+GRPO и AdamW & LR \(10^{-6}\), native KL coefficient \num{0.001}, \(\beta_1=\num{0.9}\), \(\beta_2=\num{0.999}\). Resume disabled. \\
+Лимиты vLLM & \texttt{max\_num\_seqs}=16, \texttt{max\_num\_batched\_tokens}=2048, \texttt{max\_model\_len}=4352. \\
+\bottomrule
+\end{tabularx}
+\end{table}

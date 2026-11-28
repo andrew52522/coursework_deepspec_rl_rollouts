@@ -1,0 +1,24 @@
+% Source: D01_reward_windows.csv
+\begin{table}[H]
+\caption{Охват reward-сигнала в десятишаговых окнах DSpark}
+\label{tab:ds-reward}
+\centering\small
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$\theta$ & Reward, \% & Mixed, \% & Сигн. ответы, \% & Сигн. токены, \% & Шаги без PG \\
+\midrule
+0 & \num{53.75} & \num{51.88} & \num{51.88} & \num{53.66} & 0 \\
+50 & \num{76.56} & \num{26.88} & \num{26.88} & \num{32.63} & 0 \\
+100 & \num{82.03} & \num{28.13} & \num{28.13} & \num{34.92} & 0 \\
+150 & \num{84.53} & \num{24.38} & \num{24.38} & \num{29.64} & 1 \\
+200 & \num{85.00} & \num{23.13} & \num{23.13} & \num{28.01} & 1 \\
+250 & \num{85.78} & \num{22.50} & \num{22.50} & \num{27.14} & 0 \\
+300 & \num{86.72} & \num{20.00} & \num{20.00} & \num{26.38} & 0 \\
+350 & \num{87.66} & \num{18.13} & \num{18.13} & \num{23.90} & 1 \\
+400 & \num{86.09} & \num{19.38} & \num{19.38} & \num{25.63} & 1 \\
+450 & \num{87.19} & \num{20.63} & \num{20.63} & \num{28.01} & 0 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\raggedright
+Сигнальные токены учитываются по валидной маске. Проценты описывают охват сигнала.
+\end{table}

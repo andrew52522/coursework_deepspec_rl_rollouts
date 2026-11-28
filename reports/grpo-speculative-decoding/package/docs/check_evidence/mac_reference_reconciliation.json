@@ -1,0 +1,244 @@
+{
+  "status": "PASS",
+  "relative_tolerance": 1e-12,
+  "absolute_tolerance": 1e-09,
+  "comparisons": [
+    {
+      "output": "data/steps.csv",
+      "reference": "tables/all_steps.csv",
+      "reference_sha256": "cf1164dd119d874bb47894fd7783bad31d770b1834d2ec6cb6ed875ba4ede170",
+      "key": [
+        "run_id",
+        "step"
+      ],
+      "matched_rows": 930,
+      "count_columns": [],
+      "float_columns": [
+        [
+          "timing_s/gen",
+          "timing_s/gen"
+        ],
+        [
+          "timing_s/step",
+          "timing_s/step"
+        ],
+        [
+          "actor/kl_loss",
+          "actor/kl_loss"
+        ],
+        [
+          "actor/grad_norm",
+          "actor/grad_norm"
+        ],
+        [
+          "critic/rewards/mean",
+          "critic/rewards/mean"
+        ]
+      ],
+      "max_abs_float_difference": 0.0
+    },
+    {
+      "output": "tables/01_run_totals.csv",
+      "reference": "eda_outputs/runs.csv",
+      "reference_sha256": "979fd333a5bb4d3e4a3e9cfd2a152e037162532621bb44973f78726cf139f0ee",
+      "key": [
+        "run_id"
+      ],
+      "matched_rows": 28,
+      "count_columns": [
+        [
+          "response_tokens",
+          "tokens"
+        ],
+        [
+          "proposed",
+          "proposed"
+        ],
+        [
+          "accepted",
+          "accepted"
+        ],
+        [
+          "verify",
+          "verify"
+        ]
+      ],
+      "float_columns": [
+        [
+          "gen_s",
+          "gen_s"
+        ],
+        [
+          "full_step_s",
+          "step_s"
+        ],
+        [
+          "strict_reward",
+          "reward"
+        ],
+        [
+          "throughput_tok_s",
+          "tps"
+        ],
+        [
+          "acceptance",
+          "micro"
+        ]
+      ],
+      "max_abs_float_difference": 1.1368683772161603e-13
+    },
+    {
+      "output": "tables/T06_budget_by_run.csv",
+      "reference": "analysis_20261124/tables/06_run_metrics.csv",
+      "reference_sha256": "fd39dd4c991f935c01e861f6491ccf39055ec51a74e607022c77b4336f55a327",
+      "key": [
+        "run_id"
+      ],
+      "matched_rows": 15,
+      "count_columns": [
+        [
+          "response_tokens",
+          "response_tokens"
+        ],
+        [
+          "answers",
+          "answers"
+        ]
+      ],
+      "float_columns": [
+        [
+          "gen_s",
+          "gen_s"
+        ],
+        [
+          "full_step_s",
+          "full_grpo_steps_s"
+        ],
+        [
+          "throughput_tok_s",
+          "throughput_tok_s"
+        ],
+        [
+          "initialization_s",
+          "initialization_s"
+        ],
+        [
+          "command_wall_s",
+          "command_wall_s"
+        ]
+      ],
+      "max_abs_float_difference": 0.0
+    },
+    {
+      "output": "tables/T04_ar_repeat_summary.csv",
+      "reference": "analysis_20261124/tables/07_checkpoint_mean_sd_min_max.csv",
+      "reference_sha256": "e982ebf482bf05ce47568e3f306901e83f8daa1370edb332555584288e36c88b",
+      "key": [
+        "checkpoint"
+      ],
+      "matched_rows": 3,
+      "count_columns": [
+        [
+          "n_runs",
+          "gen_s__count"
+        ]
+      ],
+      "float_columns": [
+        [
+          "gen_step_mean",
+          "gen_s_per_step__mean"
+        ],
+        [
+          "gen_step_sd",
+          "gen_s_per_step__std"
+        ],
+        [
+          "throughput_mean",
+          "throughput_tok_s__mean"
+        ],
+        [
+          "throughput_sd",
+          "throughput_tok_s__std"
+        ],
+        [
+          "mean_length",
+          "mean_length__mean"
+        ]
+      ],
+      "max_abs_float_difference": 0.0
+    },
+    {
+      "output": "tables/04_completion_example.csv",
+      "reference": "analysis_20261124/tables/26_completion_seed42_step8.csv",
+      "reference_sha256": "64fbd539642b76ae174c30d300e30841dd00cac130fbac6a8c662dc680cdf1e5",
+      "key": [
+        "checkpoint",
+        "seed",
+        "step"
+      ],
+      "matched_rows": 3,
+      "count_columns": [],
+      "float_columns": [
+        [
+          "engine_request_envelope_s",
+          "engine_request_envelope_s"
+        ],
+        [
+          "last1_completion_tail_s",
+          "last1_completion_tail_s"
+        ],
+        [
+          "last3_completion_tail_s",
+          "last3_completion_tail_s"
+        ]
+      ],
+      "max_abs_float_difference": 1.7208456881689926e-15
+    },
+    {
+      "output": "tables/T06_budget_by_run.csv",
+      "reference": "tables/training_totals.csv",
+      "reference_sha256": "36a7ca2df8f73ff5d50362cb3bba43b5cf64f34d9f31ad27da66963cd258fc5e",
+      "key": [
+        "run_id"
+      ],
+      "matched_rows": 2,
+      "count_columns": [
+        [
+          "answers",
+          "answers"
+        ],
+        [
+          "response_tokens",
+          "tokens"
+        ],
+        [
+          "proposed",
+          "proposed"
+        ],
+        [
+          "accepted",
+          "accepted"
+        ]
+      ],
+      "float_columns": [
+        [
+          "gen_s",
+          "gen_time"
+        ],
+        [
+          "full_step_s",
+          "total_step_time"
+        ],
+        [
+          "strict_reward",
+          "strict_reward"
+        ],
+        [
+          "command_wall_s",
+          "command_wall_s"
+        ]
+      ],
+      "max_abs_float_difference": 0.0
+    }
+  ]
+}

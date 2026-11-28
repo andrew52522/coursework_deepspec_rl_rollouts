@@ -1,0 +1,97 @@
+\subsection{Исторические обучения и дополнительные временные представления}
+
+Сопоставимы ли траектории native KL двух основных обучений? На рисунке~\ref{fig:a1} сохранены независимые траектории GRPO200 и GRPO450.
+\reportfigure{A01_independent_training_kl.pdf}
+  {Native KL двух независимых основных обучений.}
+  {fig:a1}
+
+Средние native KL по первым 200 шагам составляют \num{0.010162} и \num{0.008821} соответственно. Это измерения на собственных rollout каждой траектории.
+
+Каков разброс initialization в повторной AR-серии? Отдельные повторы показаны на рисунке~\ref{fig:a2}.
+\reportfigure{A02_ar_initialization.pdf}
+  {Initialization в AR, пять повторов на checkpoint.}
+  {fig:a2}
+
+В \(\theta_{450}\) разброс включает наблюдение \num{128.24} с при медиане \num{74.77} с. Причина отдельного наблюдения не установлена.
+
+Как распределяется initialization в 18 исходных запусках? См. рисунок~\ref{fig:a2b}.
+\reportfigure{A02b_original_methods_initialization.pdf}
+  {Initialization отдельных запусков исходной центральной матрицы.}
+  {fig:a2b}
+
+Initialization занимает от \num{97.09} до \num{114.82} с. На пару «метод, checkpoint» приходится одно наблюдение. Исходная матрица и 15 повторных AR-запусков представляют разные серии.
+
+Какие фазы различались в исходном сравнении AR? На рисунке~\ref{fig:a3} показаны два исторических запуска из исходной policy и \(\theta_{200}^{\mathrm{old}}\).
+\reportfigure[0.84\linewidth]{ar_old_theta0_vs_theta200.pdf}
+  {Историческое фазовое сравнение AR для исходной policy и старого checkpoint после 200 шагов.}
+  {fig:a3}
+
+В десятишаговых запусках суммарное generation составляет \num{298.72} и \num{493.06} с. Разбиение по фазам описывает эти запуски и не позволяет установить причину различия.
+
+Для упорядоченных по длине ответов определим разрывы
+\[
+\Delta_1=L_{\max}-\operatorname{mean}(L_{\mathrm{other}\,63}),
+\qquad
+\Delta_3=\operatorname{mean}(L_{\mathrm{top}\,3})-\operatorname{mean}(L_{\mathrm{other}\,61}).
+\]
+Обе величины вычисляются внутри отдельного батча из 64 ответов. Исключение одного или трёх ответов относится только к диагностическому расчёту среднего. Измеренное время соответствует полному батчу.
+
+Как разрывы длин связаны с generation и TPS? См. ранговые корреляции на рисунке~\ref{fig:a4}.
+\reportfigure{A04_tail_correlations.pdf}
+  {Ранговые корреляции разрывов длин с generation и throughput в повторном AR.}
+  {fig:a4}
+
+К примеру, для \(\theta_0\), seed 42, Spearman \(\rho\) для разрыва между самым длинным ответом и средним по остальным равны \num{0.697} для generation и \num{-0.600} для throughput. Каждая оценка описывает десять зависимых шагов.
+
+Чувствительность к первому шагу представлена в таблице~\ref{tab:first-step} для тех же 15 запусков. Окна 1–10 и 2–10 перекрываются.
+\input{sections/tables/first-step}
+
+\subsection{Телеметрия AR}
+
+Как различалась наблюдаемая загрузка GPU между фазами? На рисунке~\ref{fig:a6} представлена фазовая сводка.
+\reportfigure{ar_telemetry_report.pdf}
+  {Выборочная загрузка и наблюдаемая VRAM по фазам AR. Пограничные отсчёты исключены.}
+  {fig:a6}
+
+Покрытие составляет 15 запусков, по пять на старт. В трёх запусках зарегистрировано по одному пропуску GPU-отсчёта. Sampled utilisation и VRAM не заменяют kernel occupancy или allocator peak. Отсутствующие интервалы не заполняются нулями.
+
+\subsection{Исходные строки центральной матрицы}
+
+Таблицы~\ref{tab:central-original} и~\ref{tab:central-origin-more} сохраняют показатели всех 18 исходных запусков, включая одиночный AR, и их отношения к повторному AR. Существенные для загрузки и интерпретации настройки даны в разделе~\ref{app:settings}.
+\input{sections/tables/central-original}
+\input{sections/tables/central-origin-more}
+
+\subsection{Сводки диагностических продолжений DSpark}
+
+В таблице~\ref{tab:ds-reward} сведены reward, охват сигнала и нулевые шаги по десятишаговым окнам. В таблице~\ref{tab:ds-nll} показаны endpoints fixed-probe KL и token-weighted NLL. Пошаговый reward, все probe states и optimizer attempts сохранены в \path{tables/D01_reward_steps.csv}, \path{tables/D02_probe_states.csv} и \path{tables/D00_optimizer_attempts.csv} вычислительного комплекта.
+\input{sections/tables/ds-reward}
+\input{sections/tables/ds-nll}
+
+\subsection{Настройки и проверка синхронизации}
+\label{app:settings}
+
+Таблица~\ref{tab:settings-common} дополняет паспорт настройками 45 исторических и повторных AR-запусков. Настройки конкретных запусков и provenance сохранены в \path{tables/T01_settings_by_run.csv} и \path{tables/D00_run_passport.csv}.
+\input{sections/tables/settings-common}
+
+Разделяемые с target параметры исключались из проверки private drafter. В отдельном двухшаговом DSpark smoke записан полный отпечаток private drafter. Квитанции и охват проверок приведены в \path{report/ENGINEERING_EVIDENCE.md} вычислительного комплекта.
+
+\subsection{Определения метрик и воспроизводимость}
+
+Strict reward — двоичное решение сохранённого scorer. Mixed-группа содержит ответы обоих классов. Токены с ненулевым advantage считаются по валидной маске; число возвращённых токенов фиксируется отдельно.
+
+В исторических GRPO200 и GRPO450 \texttt{actor/kl\_loss} — native low-variance KL estimator по выбранным response-токенам. Для
+\(d=\operatorname{clip}(\log p_{\mathrm{ref}}-\log p_{\mathrm{actor}},-20,20)\)
+значение на токене равно \(\operatorname{clip}(\exp(d)-d-1,-10,10)\).
+Агрегация использует \texttt{response\_mask} и \texttt{token-mean} с глобальным знаменателем. Значение записывается до умножения на коэффициент \(\beta=\num{0.001}\), который применяется в objective. Определение восстановлено по effective-конфигурациям обоих обучений и закреплённой версии VERL. Отдельные копии установленных \texttt{losses.py} и \texttt{core\_algos.py} из исторических контейнеров не сохранились.
+
+Native \texttt{response\_length/clip\_ratio} сравнивает длину с шириной padded batch; лимит и finish/stop reasons хранятся отдельно. Для request-интервалов разности monotonic timestamps вычислены в целых наносекундах после проверки clock domains.
+
+Fixed-probe KL усреднён по 128 фиксированным позициям; NLL — по 3888 валидным токенам. Для ESS вклады DP в пределах измерения объединяются через \(N\), \(\sum w_i\) и \(\sum w_i^2\); rank-level ESS не усредняется. Raw использует исходные log-ratios, bounded ограничивает log-weight интервалом \([-20,20]\). Определения, границы таймеров и provenance приведены в \path{docs/data_dictionary.md}, \path{docs/provenance.md} и \path{data/dspark/metric_definitions.json} вычислительного комплекта.
+
+Комплект включает единый notebook, переносимые данные, определения метрик, provenance, зависимости, LaTeX-исходники и результаты вычислений. Анализ использует относительные пути, выполняется на CPU и не требует весов моделей или повторного обучения.
+
+Notebook выполнен из распакованного финального вычислительного ZIP в свежем kernel: 23 из 23 code cells, 35 CSV и 14 рисунков в PDF и PNG. Контроль включения DSpark подтвердил сохранность 20 прежних CSV и рисунков~\ref{fig:f1}–\ref{fig:f6}. Документационная версия \texttt{r2-docs} не изменяла вычислительные артефакты. Квитанция сохранена в \path{docs/check_evidence/mac_dspark_final_zip_execution_receipt.json}.
+
+\subsection{Использование ИИ}
+
+Инструменты ИИ использовались для редактирования текста, LaTeX-вёрстки и подготовки проверок комплекта. Численные результаты опираются на сохранённые измерения и вычисления в notebook.

@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE_INPUTS",
+  "source_archive_sha256": "ce249e59d69906201e908918da7ae100c2c519c204c3508bc8deee8521550eaf",
+  "source_contract": "2 (linked DSpark diagnostics)",
+  "missing_sources": [],
+  "expected_optional_unavailable": [
+    "command_wall for 15 AR repeats",
+    "detailed stop_reason"
+  ],
+  "runs": 55,
+  "native_steps": 1180,
+  "individual_short_responses": 33920,
+  "f6_requests": 192,
+  "all_series_answer_count": 75520,
+  "dspark_runs": 10,
+  "dspark_steps": 100,
+  "dspark_responses": 6400
+}

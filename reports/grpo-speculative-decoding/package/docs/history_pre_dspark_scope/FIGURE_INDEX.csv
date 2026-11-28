@@ -1,0 +1,7 @@
+figure_id,question_or_title,included_preview,expected_final_stem_before_mac_adapter,preview_provenance
+F1,Историческое GRPO450: native KL/reward/grad_norm,selected_previews/F1.png,F01_training450_native,N2/65–66; в окончательной версии LR/β вынесены из рисунка
+F2,Сравнение методов: generation и полные измеренные шаги,selected_previews/F2.png,F02_methods_with_repeated_AR,Preview по округлённым legacy outputs и AR CSV; конечные времена пересчитаны SOL6.2
+F3,Pooled acceptance центральной матрицы,selected_previews/F3.png,F03_acceptance,Выбранная абсолютная панель исходного output N2/18
+F4,AR: generation и TPS пяти повторов,selected_previews/F4.png,F04_ar_policy_boxplots,Сохранённый исходный output N3/42
+F5,AR: generation по десяти батчам,selected_previews/F5.png,F05_ar_batch_boxplots,Сохранённый исходный output N3/47
+F6,"Завершение запросов θ0/θ200new/θ450,seed42,step8",selected_previews/F6.png,F06_request_completion_tail,Сохранённый исходный output N3/67
